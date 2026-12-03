@@ -185,7 +185,7 @@ WorkBuddy 平均两三天就更新一个版本，下面这些信息最容易变�
 - [3分钟搞懂Skills](../../09-agent-engineering/04-skills/README.md) - WorkBuddy 里的技能是什么
 - [3分钟搞懂MCP](../../01-basics/08-mcp/README.md) - 连接器背后用的工具连接协议
 - 3分钟搞懂混元 - WorkBuddy 默认首发接入的腾讯大模型
-- 3分钟搞懂腾讯AI - WorkBuddy 在腾讯 AI 版图里的位置
+- [3分钟搞懂腾讯AI](../../05-ecosystem/13-tencent-ai/README.md) - WorkBuddy 在腾讯 AI 版图里的位置
 - [3分钟搞懂Prompt注入攻击](../../04-advanced/13-prompt-injection/README.md) - 为什么连接器开得越多越要小心
 
 **资料来源**：

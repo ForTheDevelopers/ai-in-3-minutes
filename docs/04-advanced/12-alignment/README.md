@@ -144,7 +144,7 @@ AI 并没有犯错，它完全做到了研究人员交给它的事：把分数�
 - [3分钟搞懂Prompt注入攻击](../13-prompt-injection/README.md) - 别人利用 AI 做坏事，和 AI 自己跑偏是两类问题
 - [3分钟搞懂Agent沙箱与权限](../../09-agent-engineering/08-sandbox-and-permissions/README.md) - 用权限和审批给 Agent 兜底
 - [3分钟搞懂Evals](../../09-agent-engineering/09-evals/README.md) - 怎么设计测试来检查模型的行为
-- 3分钟搞懂Anthropic - 把对齐研究放在核心位置的 AI 公司
+- [3分钟搞懂Anthropic](../../05-ecosystem/02-anthropic/README.md) - 把对齐研究放在核心位置的 AI 公司
 
 **资料来源**：
 

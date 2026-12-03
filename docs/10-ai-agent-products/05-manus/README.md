@@ -107,7 +107,7 @@ Manus 是这两年变化最多的 AI 公司之一，下面这些信息最容易�
 - [3分钟搞懂AI Agent](../../02-core-capabilities/05-ai-agent/README.md) - Manus 背后的基础概念
 - [3分钟搞懂Harness](../../09-agent-engineering/07-harness/README.md) - Manus 自己做的「外面那一层」到底是什么
 - [3分钟搞懂Computer Use](../../02-core-capabilities/07-computer-use/README.md) - Agent 在云电脑里点鼠标、敲键盘的原理
-- 3分钟搞懂Meta AI - 收购 Manus 又被叫停的另一方
+- [3分钟搞懂Meta AI](../../05-ecosystem/04-meta-ai/README.md) - 收购 Manus 又被叫停的另一方
 
 **资料来源**：
 

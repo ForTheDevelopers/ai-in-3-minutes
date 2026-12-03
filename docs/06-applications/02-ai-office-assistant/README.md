@@ -123,7 +123,7 @@
 
 📖 **相关阅读**：
 
-- 3分钟搞懂微软AI - Copilot 背后的微软 AI 布局
+- [3分钟搞懂微软AI](../../05-ecosystem/05-microsoft-ai/README.md) - Copilot 背后的微软 AI 布局
 - [3分钟搞懂WorkBuddy](../../10-ai-agent-products/02-workbuddy/README.md) - 腾讯的桌面办公智能体，Buddy One 的底座
 - [3分钟搞懂个人智能体](../../10-ai-agent-products/04-personal-agent/README.md) - 一直在线、替你干活的 AI 助理
 - [3分钟搞懂Agent沙箱与权限](../../09-agent-engineering/08-sandbox-and-permissions/README.md) - 怎么防止 AI 越权操作

@@ -191,7 +191,7 @@ GPU 的基本原理已经很稳定了，变化比较快的是下面这些：
 - [3分钟搞懂AI微调和LoRA](../08-fine-tuning-and-lora/README.md) - 一张消费级显卡也能做的微调方法
 - [3分钟搞懂Ollama](../../07-dev-tools/11-ollama/README.md) - 在本地跑开源模型最简单的工具
 - 3分钟搞懂开源大模型 - 本地能跑的模型有哪些
-- 3分钟搞懂英伟达 - 卖 GPU 的公司和它的 CUDA 生态
+- [3分钟搞懂英伟达](../../05-ecosystem/09-nvidia/README.md) - 卖 GPU 的公司和它的 CUDA 生态
 
 **资料来源**：
 

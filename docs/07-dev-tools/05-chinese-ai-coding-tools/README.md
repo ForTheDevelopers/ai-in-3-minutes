@@ -138,7 +138,7 @@ ZCode 的功能偏向长任务：用 Goal 设定一个能检查的目标，让�
 - 3分钟搞懂Kimi - Kimi Code 背后的月之暗面模型
 - 3分钟搞懂混元 - CodeBuddy 内置的腾讯模型
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - 积分为什么跟上下文长度挂钩
-- 3分钟搞懂中国AI公司版图 - 这些工具背后的公司各自在做什么
+- [3分钟搞懂中国AI公司版图](../../05-ecosystem/10-china-ai-landscape/README.md) - 这些工具背后的公司各自在做什么
 
 **资料来源**：
 
