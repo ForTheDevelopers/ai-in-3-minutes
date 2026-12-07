@@ -130,9 +130,9 @@ DeepSeek 的变化很快，下面这些信息最容易过时：
 
 📖 **相关阅读**：
 
-- 3分钟搞懂DeepSeek模型 - 模型篇：V4.1 怎么选、为什么便宜、怎么调用 API
+- [3分钟搞懂DeepSeek模型](../../03-models/06-deepseek-models/README.md) - 模型篇：V4.1 怎么选、为什么便宜、怎么调用 API
 - [3分钟搞懂推理模型](../../04-advanced/01-reasoning-models/README.md) - R1 背后的「先思考再回答」是怎么回事
-- 3分钟搞懂开源大模型 - 开放权重模型的整体格局
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开放权重模型的整体格局
 - [3分钟搞懂中国AI公司版图](../10-china-ai-landscape/README.md) - DeepSeek 在国内 AI 行业里的位置
 - [3分钟搞懂英伟达](../09-nvidia/README.md) - 被 R1 带崩一天的芯片公司，以及它为什么很快涨了回来
 

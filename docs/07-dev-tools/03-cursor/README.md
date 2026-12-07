@@ -174,7 +174,7 @@ Cursor 是变化最快的 AI 编程工具之一，几乎每周都有更新。下
 - [3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) - Cursor 和 Copilot、Claude Code 这些工具怎么选
 - [3分钟搞懂Claude Code](../06-claude-code/README.md) - Anthropic 的编程 Agent，主打终端
 - [3分钟搞懂Codex](../07-codex/README.md) - OpenAI 的编程 Agent，也能装进 Cursor 里用
-- 3分钟搞懂Grok - Cursor 现在的自家模型，以及 The X Subscription 的来龙去脉
+- [3分钟搞懂Grok](../../03-models/04-grok/README.md) - Cursor 现在的自家模型，以及 The X Subscription 的来龙去脉
 - [3分钟搞懂xAI](../../05-ecosystem/06-xai/README.md) - 收购 Cursor 的 SpaceX 旗下 AI 公司
 - [3分钟搞懂Vibe Coding](../01-vibe-coding/README.md) - 不看代码、全靠 AI 写程序的方式，Cursor 是常用工具之一
 - [3分钟搞懂Agent沙箱与权限](../../09-agent-engineering/08-sandbox-and-permissions/README.md) - 为什么 Agent 动手之前需要权限控制

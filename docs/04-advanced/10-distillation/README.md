@@ -148,8 +148,8 @@ DeepSeek 在论文里专门做了这个实验：拿同一个 Qwen2.5-32B，一�
 - [3分钟搞懂模型量化](../11-quantization/README.md) - 蒸馏之后常用的另一种瘦身方法
 - [3分钟搞懂推理模型](../01-reasoning-models/README.md) - R1 蒸馏版学的就是推理模型的思考过程
 - [3分钟搞懂强化学习(RLHF)](../09-rlhf/README.md) - 小模型为什么更适合蒸馏而不是强化学习
-- 3分钟搞懂DeepSeek模型 - R1 和它的蒸馏版从哪里来
-- 3分钟搞懂Qwen - 用在线蒸馏训练小模型的代表
+- [3分钟搞懂DeepSeek模型](../../03-models/06-deepseek-models/README.md) - R1 和它的蒸馏版从哪里来
+- [3分钟搞懂Qwen](../../03-models/07-qwen/README.md) - 用在线蒸馏训练小模型的代表
 
 **资料来源**：
 

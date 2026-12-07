@@ -142,7 +142,7 @@ OpenAI 没有公开 o1 的训练细节，公开得比较完整的是 2025 年 1 
 
 - [3分钟搞懂思维链](../02-chain-of-thought/README.md) - 推理模型背后的基础方法
 - [3分钟搞懂强化学习(RLHF)](../09-rlhf/README.md) - 模型是怎么通过奖励学习的
-- 3分钟搞懂DeepSeek模型 - 从 R1 到思考模式的完整演变
+- [3分钟搞懂DeepSeek模型](../../03-models/06-deepseek-models/README.md) - 从 R1 到思考模式的完整演变
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - 思考内容为什么会占上下文和增加费用
 - [3分钟搞懂Agent Loop](../../09-agent-engineering/01-agent-loop/README.md) - 思考和工具调用是怎么交替进行的
 - [3分钟搞懂AI幻觉](../04-hallucination/README.md) - 为什么想得再久也可能编造内容

@@ -231,8 +231,8 @@ LoRA 的基本原理已经很稳定了，变化比较快的是周边的内容：
 - [3分钟搞懂模型量化](../11-quantization/README.md) - QLoRA 里 4-bit 压缩的原理
 - [3分钟搞懂强化学习(RLHF)](../09-rlhf/README.md) - 偏好微调和强化学习微调的来历
 - [3分钟搞懂蒸馏](../10-distillation/README.md) - 另一种把大模型能力迁移到小模型的方法
-- 3分钟搞懂开源大模型 - 能拿来微调的底座有哪些
-- 3分钟搞懂Qwen - 国内最常用的微调底座和它的许可证
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 能拿来微调的底座有哪些
+- [3分钟搞懂Qwen](../../03-models/07-qwen/README.md) - 国内最常用的微调底座和它的许可证
 - [3分钟搞懂AI算力和GPU](../07-compute-and-gpu/README.md) - 显存为什么是训练的瓶颈
 
 **资料来源**：

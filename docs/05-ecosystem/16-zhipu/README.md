@@ -128,9 +128,9 @@
 
 📖 **相关阅读**：
 
-- 3分钟搞懂GLM - GLM-5 系列各个版本怎么选，以及订阅编程套餐要注意什么
+- [3分钟搞懂GLM](../../03-models/10-glm/README.md) - GLM-5 系列各个版本怎么选，以及订阅编程套餐要注意什么
 - [3分钟搞懂国产AI编程工具](../../07-dev-tools/05-chinese-ai-coding-tools/README.md) - 国产模型和编程工具的组合用法
-- 3分钟搞懂开源大模型 - 开放权重的模型怎么用、许可证有什么区别
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开放权重的模型怎么用、许可证有什么区别
 - [3分钟搞懂MiniMax](../18-minimax/README.md) - 和智谱同期上市、同样转向开放平台的另一家公司
 - [3分钟搞懂DeepSeek](../15-deepseek/README.md) - 把国产模型 API 价格压下来的公司
 - [3分钟搞懂AI商业模式](../../08-business-ethics/01-ai-business-models/README.md) - 订阅、API 调用和私有化部署三种赚钱方式的区别

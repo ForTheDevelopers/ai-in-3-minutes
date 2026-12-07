@@ -146,7 +146,7 @@ Vibe 没有面向国内用户提供服务，但 Mistral 的开放权重模型可
 
 📖 **相关阅读**：
 
-- 3分钟搞懂开源大模型 - 开源和开放权重的区别，以及开源模型的整体格局
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开源和开放权重的区别，以及开源模型的整体格局
 - [3分钟搞懂AI监管政策](../../08-business-ethics/06-ai-regulation/README.md) - 欧盟 AI 法案对 Mistral 的影响
 - [3分钟搞懂中国AI公司版图](../10-china-ai-landscape/README.md) - Mistral 在性价比上最直接的对手们
 - [3分钟搞懂Meta AI](../04-meta-ai/README.md) - 两位联合创始人的老东家

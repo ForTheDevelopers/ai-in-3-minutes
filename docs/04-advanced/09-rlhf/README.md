@@ -158,7 +158,7 @@ RLHF 的基本思路已经比较稳定了，变化比较快的是这些地方：
 - [3分钟搞懂推理模型](../01-reasoning-models/README.md) - 用强化学习训练出来的“会思考”的模型
 - [3分钟搞懂AI微调和LoRA](../08-fine-tuning-and-lora/README.md) - 监督微调、偏好微调和强化学习微调怎么选
 - [3分钟搞懂训练和推理](../../01-basics/05-training-and-inference/README.md) - 预训练和后训练分别在做什么
-- 3分钟搞懂GPT系列 - 从 GPT-3 到 ChatGPT 的演变
+- [3分钟搞懂GPT系列](../../03-models/01-gpt/README.md) - 从 GPT-3 到 ChatGPT 的演变
 
 **资料来源**：
 

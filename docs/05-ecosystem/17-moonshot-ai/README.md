@@ -142,8 +142,8 @@ K3 发布时被称为参数规模最大的开源模型，在 Artificial Analysis
 
 📖 **相关阅读**：
 
-- 3分钟搞懂Kimi - K 系列每一代多了什么，K3 许可证和三种用法怎么选
-- 3分钟搞懂开源大模型 - 开放权重的模型怎么用、许可证有什么区别
+- [3分钟搞懂Kimi](../../03-models/09-kimi/README.md) - K 系列每一代多了什么，K3 许可证和三种用法怎么选
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开放权重的模型怎么用、许可证有什么区别
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - 上下文窗口是什么，为什么越长越难做
 - [3分钟搞懂DeepSeek](../15-deepseek/README.md) - 让月之暗面改变路线的那家公司
 - [3分钟搞懂智谱](../16-zhipu/README.md) - 同样转向 API 和编程订阅、已经在港股上市的公司

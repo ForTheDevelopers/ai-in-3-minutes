@@ -278,7 +278,7 @@ Codex 的更新非常频繁，下面这些内容最容易变化：
 
 📖 **相关阅读**：
 
-- 3分钟搞懂GPT系列 - Astra、Sol、Terra、Luna 四个档位的来历和区别
+- [3分钟搞懂GPT系列](../../03-models/01-gpt/README.md) - Astra、Sol、Terra、Luna 四个档位的来历和区别
 - [3分钟搞懂OpenAI](../../05-ecosystem/01-openai/README.md) - 推出 Codex 的公司
 - [3分钟搞懂Claude Code](../06-claude-code/README.md) - Codex 最主要的竞争对手
 - [3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) - Codex 和 Copilot、Cursor 这些工具怎么选

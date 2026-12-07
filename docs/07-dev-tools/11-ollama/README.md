@@ -354,9 +354,9 @@ Ollama 的更新非常频繁，几乎每周都会发布新版本，下面这些�
 
 📖 **相关阅读**：
 
-- 3分钟搞懂开源大模型 - Ollama 上能跑的模型都从哪来、怎么挑
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - Ollama 上能跑的模型都从哪来、怎么挑
 - [3分钟搞懂模型量化](../../04-advanced/11-quantization/README.md) - 模型为什么能压缩到普通电脑放得下
-- 3分钟搞懂Qwen - 本地部署最常用的国产开源模型
+- [3分钟搞懂Qwen](../../03-models/07-qwen/README.md) - 本地部署最常用的国产开源模型
 - [3分钟搞懂RAG检索增强](../../02-core-capabilities/04-rag/README.md) - 用本地模型搭一套私有知识库问答
 - [3分钟搞懂Hugging Face](../10-hugging-face/README.md) - 开源模型的集散地
 - [3分钟搞懂Claude Code](../06-claude-code/README.md) - 可以通过 Ollama 换上开源模型的编程 Agent

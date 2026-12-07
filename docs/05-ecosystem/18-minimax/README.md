@@ -133,7 +133,7 @@ MiniMax 的产品和经营情况变化很快，下面这些内容最容易过时
 
 📖 **相关阅读**：
 
-- 3分钟搞懂MiniMax模型 - MiniMax 各条模型线的版本、价格和怎么选
+- [3分钟搞懂MiniMax模型](../../03-models/11-minimax-models/README.md) - MiniMax 各条模型线的版本、价格和怎么选
 - [3分钟搞懂AI视频生成](../../06-applications/05-ai-video-generation/README.md) - 海螺背后的视频生成技术
 - [3分钟搞懂AI声音克隆](../../06-applications/06-ai-voice-cloning/README.md) - 语音模型能做什么，以及法律风险
 - [3分钟搞懂AI商业模式](../../08-business-ethics/01-ai-business-models/README.md) - 应用订阅和 API 调用两种赚钱方式的区别

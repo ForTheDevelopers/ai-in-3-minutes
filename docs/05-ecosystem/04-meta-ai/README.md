@@ -160,8 +160,8 @@ Meta 的 AI 业务在 2025 到 2026 年间变动得非常快，下面这些内�
 
 📖 **相关阅读**：
 
-- 3分钟搞懂Llama - Llama 模型本身的介绍
-- 3分钟搞懂开源大模型 - 开源模型怎么选
+- [3分钟搞懂Llama](../../03-models/05-llama/README.md) - Llama 模型本身的介绍
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开源模型怎么选
 - 3分钟搞懂开源和闭源 - 开源和闭源的基本概念
 - [3分钟搞懂Google AI](../03-google-ai/README.md) - 同样是闭源旗舰加开源小模型 Gemma 的打法
 - [3分钟搞懂OpenAI](../01-openai/README.md) - Muse Wonder 要追赶的对手之一

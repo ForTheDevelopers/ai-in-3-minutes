@@ -306,7 +306,7 @@ Claude Code 是更新最频繁的 AI 工具之一，下面这些内容最容易�
 
 📖 **相关阅读**：
 
-- 3分钟搞懂Claude - Claude Code 背后的四档模型和订阅套餐
+- [3分钟搞懂Claude](../../03-models/02-claude/README.md) - Claude Code 背后的四档模型和订阅套餐
 - [3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) - Claude Code 和 Copilot、Cursor 这些工具怎么选
 - [3分钟搞懂Agent Loop](../../09-agent-engineering/01-agent-loop/README.md) - 「收集信息、动手、验证」这个循环是怎么运转的
 - [3分钟搞懂Agent沙箱与权限](../../09-agent-engineering/08-sandbox-and-permissions/README.md) - 为什么 Agent 动手之前需要权限控制

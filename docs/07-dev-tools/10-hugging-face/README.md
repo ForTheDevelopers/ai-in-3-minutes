@@ -282,7 +282,7 @@ Hugging Face 的变化很快，下面这些内容最容易过时：
 📖 **相关阅读**：
 
 - [3分钟搞懂Transformer](../../01-basics/03-transformer/README.md) - Transformers 库名字的由来，也是大部分模型的底层架构
-- 3分钟搞懂开源大模型 - Hub 上最热门的那批模型都有哪些
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - Hub 上最热门的那批模型都有哪些
 - [3分钟搞懂Ollama](../11-ollama/README.md) - 把 Hub 上的 GGUF 模型拉到本地一键运行
 - [3分钟搞懂AI微调和LoRA](../../04-advanced/08-fine-tuning-and-lora/README.md) - PEFT 和 Trainer 背后的微调原理
 - [3分钟搞懂模型量化](../../04-advanced/11-quantization/README.md) - GGUF 这类量化模型为什么能省显存

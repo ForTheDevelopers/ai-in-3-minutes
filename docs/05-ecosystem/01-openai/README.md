@@ -187,7 +187,7 @@ OpenAI 是变化最快的 AI 公司之一，下面这些内容最容易过时：
 
 📖 **相关阅读**：
 
-- 3分钟搞懂GPT系列 - GPT 四个档位怎么选、ChatGPT 套餐和 API 价格
+- [3分钟搞懂GPT系列](../../03-models/01-gpt/README.md) - GPT 四个档位怎么选、ChatGPT 套餐和 API 价格
 - [3分钟搞懂Anthropic](../02-anthropic/README.md) - 由 OpenAI 前员工创立的最主要竞争对手
 - [3分钟搞懂Codex](../../07-dev-tools/07-codex/README.md) - OpenAI 的编程 Agent
 - [3分钟搞懂微软AI](../05-microsoft-ai/README.md) - OpenAI 最大的股东之一

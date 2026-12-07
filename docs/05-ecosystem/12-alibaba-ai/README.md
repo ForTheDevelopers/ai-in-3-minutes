@@ -145,11 +145,11 @@ Qwen4-Max 的总参数和上一代一样是 2.4 万亿，每次只激活其中 7
 
 📖 **相关阅读**：
 
-- 3分钟搞懂Qwen - 千问模型的版本号、三种许可证和上手方式
+- [3分钟搞懂Qwen](../../03-models/07-qwen/README.md) - 千问模型的版本号、三种许可证和上手方式
 - [3分钟搞懂字节跳动AI](../11-bytedance-ai/README.md) - 豆包加火山引擎，阿里在入口和云上最直接的对手
 - [3分钟搞懂腾讯AI](../13-tencent-ai/README.md) - 另一条路：产品优先，用 WorkBuddy 先赚到钱
 - [3分钟搞懂中国AI公司版图](../10-china-ai-landscape/README.md) - 阿里在国产 AI 公司里的位置
-- 3分钟搞懂开源大模型 - 开源模型的整体格局，和 Qwen 为什么能当底座
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开源模型的整体格局，和 Qwen 为什么能当底座
 - [3分钟搞懂个人智能体](../../10-ai-agent-products/04-personal-agent/README.md) - 千问Go! 这类替你办事的智能体是怎么工作的
 - [3分钟搞懂AI办公助手](../../06-applications/02-ai-office-assistant/README.md) - 千问办公、悟空所在的办公 AI 赛道
 

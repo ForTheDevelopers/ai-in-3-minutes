@@ -149,7 +149,7 @@ Grok 和 X 目前都**不对中国内地用户提供服务**。Cursor 在国内�
 
 📖 **相关阅读**：
 
-- 3分钟搞懂Grok - Grok 各版本的变化、订阅方案和 API 价格
+- [3分钟搞懂Grok](../../03-models/04-grok/README.md) - Grok 各版本的变化、订阅方案和 API 价格
 - [3分钟搞懂Anthropic](../02-anthropic/README.md) - Colossus 1 最大的租户
 - [3分钟搞懂Cursor](../../07-dev-tools/03-cursor/README.md) - 被 SpaceX 收购后，模型和收费有哪些变化
 - [3分钟搞懂OpenAI](../01-openai/README.md) - 马斯克参与创办、后来又和他打官司的 AI 公司

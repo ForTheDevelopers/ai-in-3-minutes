@@ -134,9 +134,9 @@ ZCode 的功能偏向长任务：用 Goal 设定一个能检查的目标，让�
 - [3分钟搞懂Harness](../../09-agent-engineering/07-harness/README.md) - 为什么同一个模型放在不同工具里效果不一样
 - [3分钟搞懂OpenCode](../08-opencode/README.md) - 可以接入国产模型的开源编程工具
 - [3分钟搞懂Claude Code](../06-claude-code/README.md) - 海外最常被拿来和 ZCode、Kimi Code 比较的终端工具
-- 3分钟搞懂GLM - ZCode 背后的智谱模型
-- 3分钟搞懂Kimi - Kimi Code 背后的月之暗面模型
-- 3分钟搞懂混元 - CodeBuddy 内置的腾讯模型
+- [3分钟搞懂GLM](../../03-models/10-glm/README.md) - ZCode 背后的智谱模型
+- [3分钟搞懂Kimi](../../03-models/09-kimi/README.md) - Kimi Code 背后的月之暗面模型
+- [3分钟搞懂混元](../../03-models/13-hunyuan/README.md) - CodeBuddy 内置的腾讯模型
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - 积分为什么跟上下文长度挂钩
 - [3分钟搞懂中国AI公司版图](../../05-ecosystem/10-china-ai-landscape/README.md) - 这些工具背后的公司各自在做什么
 

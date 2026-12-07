@@ -205,7 +205,7 @@ vllm serve Qwen/Qwen3.6-27B-FP8
 - [3分钟搞懂AI微调和LoRA](../08-fine-tuning-and-lora/README.md) - QLoRA 把量化和微调结合在一起
 - [3分钟搞懂蒸馏](../10-distillation/README.md) - 另一种把模型变小的方法
 - [3分钟搞懂训练和推理](../../01-basics/05-training-and-inference/README.md) - 量化主要优化的是推理阶段
-- 3分钟搞懂开源大模型 - 量化版本大多来自开源模型
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 量化版本大多来自开源模型
 
 **资料来源**：
 

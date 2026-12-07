@@ -164,7 +164,7 @@ Hermes Agent 的版本更新非常频繁，下面这些信息最容易变：
 - [3分钟搞懂上下文工程](../../09-agent-engineering/03-context-engineering/README.md) - 为什么笔记本要设上限、技能要按需加载
 - [3分钟搞懂Agent沙箱与权限](../../09-agent-engineering/08-sandbox-and-permissions/README.md) - 为什么建议把它放进容器里跑
 - [3分钟搞懂Prompt注入攻击](../../04-advanced/13-prompt-injection/README.md) - 会记笔记的 Agent 为什么更怕被注入
-- 3分钟搞懂MiniMax模型 - 托管版 MaxHermes 背后的模型
+- [3分钟搞懂MiniMax模型](../../03-models/11-minimax-models/README.md) - 托管版 MaxHermes 背后的模型
 
 **资料来源**：
 

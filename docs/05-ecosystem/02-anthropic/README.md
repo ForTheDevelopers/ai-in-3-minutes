@@ -209,7 +209,7 @@ Anthropic 是变化最快的 AI 公司之一，下面这些内容最容易过时
 
 📖 **相关阅读**：
 
-- 3分钟搞懂Claude - Claude 四个档位怎么选、价格和套餐
+- [3分钟搞懂Claude](../../03-models/02-claude/README.md) - Claude 四个档位怎么选、价格和套餐
 - [3分钟搞懂OpenAI](../01-openai/README.md) - Anthropic 最主要的竞争对手
 - [3分钟搞懂Claude Code](../../07-dev-tools/06-claude-code/README.md) - 带动 Anthropic 收入增长的编程 Agent
 - [3分钟搞懂AI对齐](../../04-advanced/12-alignment/README.md) - Anthropic 安全研究的核心问题

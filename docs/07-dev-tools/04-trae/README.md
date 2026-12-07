@@ -137,7 +137,7 @@ TRAE 是改动最频繁的 AI 编程工具之一，下面几项最容易过时�
 - [3分钟搞懂Cursor](../03-cursor/README.md) - 同样基于 VS Code 的 AI 编程软件，TRAE 最常被拿来比较的对象
 - [3分钟搞懂Claude Code](../06-claude-code/README.md) - 想用 Claude 写代码，可以看这款终端工具
 - [3分钟搞懂Vibe Coding](../01-vibe-coding/README.md) - 不看代码、全靠 AI 写程序的方式，SOLO 模式就是为它设计的
-- 3分钟搞懂豆包大模型 - TRAE 内置的 Seed 模型来自这里
+- [3分钟搞懂豆包大模型](../../03-models/08-doubao/README.md) - TRAE 内置的 Seed 模型来自这里
 - [3分钟搞懂字节跳动AI](../../05-ecosystem/11-bytedance-ai/README.md) - TRAE 在字节 AI 版图里的位置
 - [3分钟搞懂Agent沙箱与权限](../../09-agent-engineering/08-sandbox-and-permissions/README.md) - 为什么不建议随手开「自动运行命令」
 - [3分钟搞懂MCP](../../01-basics/08-mcp/README.md) - TRAE 连接外部工具用的协议

@@ -141,12 +141,12 @@
 
 📖 **相关阅读**：
 
-- 3分钟搞懂混元 - 混元各个型号、开源协议和部署门槛
+- [3分钟搞懂混元](../../03-models/13-hunyuan/README.md) - 混元各个型号、开源协议和部署门槛
 - [3分钟搞懂WorkBuddy](../../10-ai-agent-products/02-workbuddy/README.md) - 腾讯办公智能体能做什么、怎么收费
 - [3分钟搞懂字节跳动AI](../11-bytedance-ai/README.md) - 另一家大厂：豆包加火山引擎的打法
 - [3分钟搞懂中国AI公司版图](../10-china-ai-landscape/README.md) - 腾讯在国产 AI 公司里的位置
 - [3分钟搞懂AI办公助手](../../06-applications/02-ai-office-assistant/README.md) - WorkBuddy 所在的办公 AI 赛道
-- 3分钟搞懂开源大模型 - Apache 2.0 这类开源协议意味着什么
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - Apache 2.0 这类开源协议意味着什么
 
 **资料来源**：
 

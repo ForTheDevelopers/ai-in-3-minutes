@@ -181,7 +181,7 @@ Google 的 AI 业务更新得很快，下面这些内容最容易过时：
 
 📖 **相关阅读**：
 
-- 3分钟搞懂Gemini - Gemini 各个模型怎么选、订阅和 API 价格
+- [3分钟搞懂Gemini](../../03-models/03-gemini/README.md) - Gemini 各个模型怎么选、订阅和 API 价格
 - [3分钟搞懂OpenAI](../01-openai/README.md) - Google 最主要的竞争对手
 - [3分钟搞懂Anthropic](../02-anthropic/README.md) - TPU 的大客户，也是竞争对手
 - [3分钟搞懂英伟达](../09-nvidia/README.md) - TPU 要挑战的对象

@@ -128,7 +128,7 @@ Seed (训练模型) ────┼→ 豆包工作 (含 TRAE、扣子, 企业�
 
 📖 **相关阅读**：
 
-- 3分钟搞懂豆包大模型 - 豆包大模型各个型号的能力、价格和怎么选
+- [3分钟搞懂豆包大模型](../../03-models/08-doubao/README.md) - 豆包大模型各个型号的能力、价格和怎么选
 - [3分钟搞懂Trae](../../07-dev-tools/04-trae/README.md) - 字节的 AI 编程工具，国内版和海外版的区别
 - [3分钟搞懂AI视频生成](../../06-applications/05-ai-video-generation/README.md) - Seedance 背后的视频生成技术
 - [3分钟搞懂AI办公助手](../../06-applications/02-ai-office-assistant/README.md) - 豆包工作所在的 AI 办公赛道

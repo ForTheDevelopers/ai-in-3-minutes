@@ -150,7 +150,7 @@ AI 的商业模式变化得非常快，下面这些信息尤其容易过时：
 - [3分钟搞懂Anthropic](../../05-ecosystem/02-anthropic/README.md) - 收入以企业和开发者按量付费为主的代表
 - [3分钟搞懂OpenAI](../../05-ecosystem/01-openai/README.md) - 订阅、广告和 API 一起做的代表
 - [3分钟搞懂Midjourney](../../05-ecosystem/08-midjourney/README.md) - 不融资、靠订阅盈利的小团队
-- 3分钟搞懂开源大模型 - 开源模型如何把 API 价格打下来
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开源模型如何把 API 价格打下来
 - [3分钟搞懂FDE](../02-fde/README.md) - AI 公司把模型卖进大企业时依靠的岗位
 
 **资料来源**：
