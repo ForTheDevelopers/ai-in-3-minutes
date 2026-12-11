@@ -1,6 +1,6 @@
 # 3分钟搞懂Anthropic
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-11
+> ⭐入门 · 更新于 2026-11-11
 >
 > Anthropic 由 7 位 OpenAI 前员工创立，靠 Claude 和 Claude Code 把年化收入做到 800 亿美元以上，正在冲刺纳斯达克上市。本文讲清它为什么出走、靠什么赚钱、安全理念怎么落地，以及上市后谁来守住它的使命。
 
@@ -205,9 +205,7 @@ Anthropic 是变化最快的 AI 公司之一，下面这些内容最容易过时
 - Claude：https://claude.ai
 - Claude 开发者文档：https://platform.claude.com/docs
 
-💬 **互动话题**：你觉得 Anthropic 用长期利益信托来守住安全使命，上市之后真的能做到吗？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Claude](../../03-models/02-claude/README.md) - Claude 四个档位怎么选、价格和套餐
 - [3分钟搞懂OpenAI](../01-openai/README.md) - Anthropic 最主要的竞争对手
@@ -236,4 +234,4 @@ Anthropic 是变化最快的 AI 公司之一，下面这些内容最容易过时
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂OpenAI](../01-openai/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Google AI](../03-google-ai/README.md) ➡️
+← 上一篇：[3分钟搞懂OpenAI](../01-openai/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Google AI](../03-google-ai/README.md) →

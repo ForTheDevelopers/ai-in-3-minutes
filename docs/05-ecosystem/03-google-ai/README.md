@@ -1,6 +1,6 @@
 # 3分钟搞懂Google AI
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-29
+> ⭐入门 · 更新于 2026-11-29
 >
 > Google 是少数从芯片、模型到用户入口全都自己有的 AI 公司。本文讲清它为什么起步慢了半拍、Gemini 4 的四个型号怎么区分、TPU 为什么开始卖给竞争对手，以及 AI 搜索给它的广告业务带来了什么压力。
 
@@ -177,9 +177,7 @@ Google 的 AI 业务更新得很快，下面这些内容最容易过时：
 - Google DeepMind：https://deepmind.google
 - Gemini API 更新日志：https://ai.google.dev/gemini-api/docs/changelog
 
-💬 **互动话题**：你平时遇到问题，第一反应是去搜索引擎搜，还是直接问 AI？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Gemini](../../03-models/03-gemini/README.md) - Gemini 各个模型怎么选、订阅和 API 价格
 - [3分钟搞懂OpenAI](../01-openai/README.md) - Google 最主要的竞争对手
@@ -213,4 +211,4 @@ Google 的 AI 业务更新得很快，下面这些内容最容易过时：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Anthropic](../02-anthropic/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Meta AI](../04-meta-ai/README.md) ➡️
+← 上一篇：[3分钟搞懂Anthropic](../02-anthropic/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Meta AI](../04-meta-ai/README.md) →

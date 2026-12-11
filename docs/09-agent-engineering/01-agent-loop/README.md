@@ -1,6 +1,6 @@
 # 3分钟搞懂Agent Loop
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-10-12
+> ⭐⭐中级 · 更新于 2026-10-12
 >
 > Agent Loop 就是 AI 干活时“想一步、做一步、看结果、再决定下一步”的循环。本文讲清循环里模型和外层程序各管什么、循环靠哪几种方式停下来、最容易在哪里出问题，以及 2026 年新出现的 /goal 这类按目标跑循环的做法。
 
@@ -179,9 +179,7 @@ raise RuntimeError("超过步数上限, 任务未完成")
 - **Claude Agent SDK**：模型输出里没有工具调用时，循环结束；可以用 `max_turns` 限制轮数、用 `max_budget_usd` 限制花费，两者默认都不设限，超出后会返回 `error_max_turns` 或 `error_max_budget_usd`
 - **OpenAI Agents SDK**：每轮判断模型输出是最终结果、转交给其他 Agent（handoff），还是工具调用；超过 `max_turns` 会抛出 `MaxTurnsExceeded` 异常
 
-💬 **互动话题**：你见过 AI 在一个问题上反复绕圈吗？它最后是怎么跳出来的？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂工具调用](../02-function-calling/README.md) - Agent 是怎么“动手”的
 - [3分钟搞懂Harness](../07-harness/README.md) - 驱动循环转起来的那层程序
@@ -204,4 +202,4 @@ raise RuntimeError("超过步数上限, 任务未完成")
 
 ---
 
-[📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂工具调用(Function Calling)](../02-function-calling/README.md) ➡️
+[返回目录](../README.md) ｜ 下一篇：[3分钟搞懂工具调用(Function Calling)](../02-function-calling/README.md) →

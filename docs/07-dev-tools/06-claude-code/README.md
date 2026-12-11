@@ -1,6 +1,6 @@
 # 3分钟搞懂Claude Code
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-12
+> ⭐⭐中级 · 更新于 2026-11-12
 >
 > Claude Code 是 Anthropic 的编程 Agent，能自己读仓库、改文件、跑命令、验证结果。本文讲清它和代码补全的区别、权限模式怎么选、CLAUDE.md 和各种扩展管什么、模型和费用、国内用法，以及密钥泄露等风险。
 
@@ -302,9 +302,7 @@ Claude Code 是更新最频繁的 AI 工具之一，下面这些内容最容易�
 - 更新日志：https://code.claude.com/docs/en/changelog
 - 价格：https://claude.com/pricing
 
-💬 **互动话题**：你平时用 Claude Code 开的是哪种权限模式？有没有被它在 Auto 模式下拦住过某个操作，或者差点让它执行了不该执行的命令？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Claude](../../03-models/02-claude/README.md) - Claude Code 背后的四档模型和订阅套餐
 - [3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) - Claude Code 和 Copilot、Cursor 这些工具怎么选
@@ -335,4 +333,4 @@ Claude Code 是更新最频繁的 AI 工具之一，下面这些内容最容易�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂国产AI编程工具](../05-chinese-ai-coding-tools/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Codex](../07-codex/README.md) ➡️
+← 上一篇：[3分钟搞懂国产AI编程工具](../05-chinese-ai-coding-tools/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Codex](../07-codex/README.md) →

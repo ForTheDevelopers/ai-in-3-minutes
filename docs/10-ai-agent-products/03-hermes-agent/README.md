@@ -1,6 +1,6 @@
 # 3分钟搞懂Hermes Agent
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-16
+> ⭐⭐中级 · 更新于 2026-11-16
 >
 > Hermes Agent 是 Nous Research 开源的个人智能体，主打越用越聪明。其实模型没变，变的是它自己记的小笔记和自己写的技能文档。本文讲清这套学习循环、和 OpenClaw 的区别、国内怎么用，以及自己写技能的风险。
 
@@ -153,9 +153,7 @@ Hermes Agent 的版本更新非常频繁，下面这些信息最容易变：
 
 动手之前，建议先看一眼 GitHub 上的 Releases 页面和官方文档。
 
-💬 **互动话题**：如果你的 Agent 会自己总结经验、自己改操作手册，你会让它自动改，还是每次改之前都要先给你看一眼？哪类任务你最放心交给它自己去「学」？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂OpenClaw](../01-openclaw/README.md) - Hermes Agent 最直接的对手，开源个人智能体的起点
 - [3分钟搞懂WorkBuddy](../02-workbuddy/README.md) - 大厂做的桌面办公智能体，可以和自部署的 Hermes Agent 对照着看
@@ -185,4 +183,4 @@ Hermes Agent 的版本更新非常频繁，下面这些信息最容易变：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂WorkBuddy](../02-workbuddy/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂个人智能体](../04-personal-agent/README.md) ➡️
+← 上一篇：[3分钟搞懂WorkBuddy](../02-workbuddy/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂个人智能体](../04-personal-agent/README.md) →

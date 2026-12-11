@@ -1,6 +1,6 @@
 # 3分钟搞懂Prompt工程
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-10-27
+> ⭐入门 · 更新于 2026-10-27
 >
 > 提示词工程是通过设计指令、背景和示例，让大模型更准确地完成任务的方法。这篇讲清楚好提示词包含哪些部分，示例为什么管用，推理模型时代还要不要写“一步步想”，以及怎样判断一份提示词写得好不好。
 
@@ -128,14 +128,12 @@ OpenAI 在 2020 年发表的 GPT-3 论文系统研究过这种方法。论文显
 
 各家模型的特性和推荐写法变化很快，本文讲的是通用原则。具体模型的用法、思考强度的设置方式和功能限制，请以官方文档为准。
 
-💬 **互动话题**：你平时用 AI 时，最常见的一次问法是哪种？试着补上一个约束或一个示例，看看结果有没有变化。
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - 3分钟搞懂大语言模型
 - 3分钟搞懂Token和上下文
 
-📚 **资料来源**：
+**资料来源**：
 - Wei et al.，《Chain-of-Thought Prompting Elicits Reasoning in Large Language Models》，2022 年
 - Brown et al.，《Language Models are Few-Shot Learners》（GPT-3），2020 年
 - Liu et al.，《Lost in the Middle: How Language Models Use Long Contexts》，2023 年
@@ -144,4 +142,4 @@ OpenAI 在 2020 年发表的 GPT-3 论文系统研究过这种方法。论文显
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Token和上下文](../06-token-and-context/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂MCP](../08-mcp/README.md) ➡️
+← 上一篇：[3分钟搞懂Token和上下文](../06-token-and-context/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂MCP](../08-mcp/README.md) →

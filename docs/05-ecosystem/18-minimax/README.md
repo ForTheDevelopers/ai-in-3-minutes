@@ -1,6 +1,6 @@
 # 3分钟搞懂MiniMax(海螺AI)
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-30
+> ⭐入门 · 更新于 2026-11-30
 >
 > MiniMax 靠 Talkie 和海螺在海外起家，2026 年 1 月港股上市。上半年企业和开发者收入占到 63%，但毛利率只有 17.9%；11 月 Talkie 又被苹果下架。本文讲清它怎么从做应用转向卖模型，以及两条腿各自的压力。
 
@@ -129,9 +129,7 @@ MiniMax 的产品和经营情况变化很快，下面这些内容最容易过时
 - MiniMax 官网（国际版）：https://www.minimax.io
 - 海螺 AI（国内版）：https://hailuoai.com
 
-💬 **互动话题**：Talkie 在海外被下架、国内的 AI 陪伴产品也在整改，你觉得 AI 陪伴类应用还能做下去吗？如果能，应该先补上哪些保护措施？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂MiniMax模型](../../03-models/11-minimax-models/README.md) - MiniMax 各条模型线的版本、价格和怎么选
 - [3分钟搞懂AI视频生成](../../06-applications/05-ai-video-generation/README.md) - 海螺背后的视频生成技术
@@ -158,4 +156,4 @@ MiniMax 的产品和经营情况变化很快，下面这些内容最容易过时
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂月之暗面(Kimi)](../17-moonshot-ai/README.md) ｜ [📚 返回目录](../README.md)
+← 上一篇：[3分钟搞懂月之暗面(Kimi)](../17-moonshot-ai/README.md) ｜ [返回目录](../README.md)

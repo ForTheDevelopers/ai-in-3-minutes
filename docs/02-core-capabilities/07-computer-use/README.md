@@ -1,6 +1,6 @@
 # 3分钟搞懂Computer Use(电脑操作AI)
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-10-29
+> ⭐⭐中级 · 更新于 2026-10-29
 >
 > Computer Use 让 AI 看着屏幕截图去点鼠标、敲键盘，没有 API 的软件也能操作。本文讲清它的工作循环、看截图和读页面结构两种做法、两年来跑分怎么超过人类又在长任务上卡住，以及它在哪些场景值得用、风险该怎么防。
 
@@ -126,9 +126,7 @@ Computer Use 是目前变化最快的 AI 方向之一：
 
 **建议**：动手之前，以你实际使用的产品的官方文档为准。
 
-💬 **互动话题**：你手头有哪个没有 API 的系统，最想交给 AI 去点？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂AI Agent](../05-ai-agent/README.md) - Computer Use 是 Agent 的一种动手方式
 - [3分钟搞懂工具调用](../../09-agent-engineering/02-function-calling/README.md) - 模型只负责开单子，执行的是程序
@@ -157,4 +155,4 @@ Computer Use 是目前变化最快的 AI 方向之一：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂深度研究(Deep Research)](../06-deep-research/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂具身智能](../08-embodied-ai/README.md) ➡️
+← 上一篇：[3分钟搞懂深度研究(Deep Research)](../06-deep-research/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂具身智能](../08-embodied-ai/README.md) →

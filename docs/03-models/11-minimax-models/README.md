@@ -1,6 +1,6 @@
 # 3分钟搞懂MiniMax模型
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-12-03
+> ⭐⭐中级 · 更新于 2026-12-03
 >
 > MiniMax 的文字模型三年换了三次注意力机制，M4 又在国产芯片上跑起了 2.74 万亿参数。本文讲清换路线的原因、M4 和 M3.1 Flash 怎么选、各模型价格，以及语音、视频、音乐模型还能不能用 API 调用。
 
@@ -196,9 +196,7 @@ MiniMax 基本每两三个月就会更新一代文字模型，语音、视频模
 - MiniMax 海外开放平台：https://platform.minimax.io
 - MiniMax 的 Hugging Face 主页：https://huggingface.co/MiniMaxAI
 
-💬 **互动话题**：MiniMax 从线性注意力退回全注意力，又走向稀疏注意力。如果是你，会更看重模型的效果，还是部署和调用的成本？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂MiniMax](../../05-ecosystem/18-minimax/README.md) - MiniMax 这家公司的来历、产品和收入
 - [3分钟搞懂Kimi](../09-kimi/README.md) - 同样面对长上下文的显存问题，Kimi 选的是线性注意力和全注意力混合
@@ -232,4 +230,4 @@ MiniMax 基本每两三个月就会更新一代文字模型，语音、视频模
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂GLM](../10-glm/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂文心大模型](../12-ernie/README.md) ➡️
+← 上一篇：[3分钟搞懂GLM](../10-glm/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂文心大模型](../12-ernie/README.md) →

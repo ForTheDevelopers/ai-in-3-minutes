@@ -1,6 +1,6 @@
 # 3分钟搞懂Codex
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-12
+> ⭐⭐中级 · 更新于 2026-11-12
 >
 > Codex 是 OpenAI 的编程 Agent，能在你的电脑或云端容器里读代码、改文件、跑命令。本文讲清 Codex 这个名字指的是什么、本地和云端两种用法、沙箱和审批怎么配、四个模型怎么选、和 ChatGPT 套餐的关系，以及国内怎么接入。
 
@@ -274,9 +274,7 @@ Codex 的更新非常频繁，下面这些内容最容易变化：
 - 开源仓库和更新记录：https://github.com/openai/codex
 - 价格和用量：https://chatgpt.com/codex/pricing
 
-💬 **互动话题**：你用 Codex 时更多是在本地跑，还是把任务丢到云端？沙箱模式你开的是 `workspace-write`，还是已经放心地用上了自动审查？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂GPT系列](../../03-models/01-gpt/README.md) - Astra、Sol、Terra、Luna 四个档位的来历和区别
 - [3分钟搞懂OpenAI](../../05-ecosystem/01-openai/README.md) - 推出 Codex 的公司
@@ -314,4 +312,4 @@ Codex 的更新非常频繁，下面这些内容最容易变化：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Claude Code](../06-claude-code/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂OpenCode](../08-opencode/README.md) ➡️
+← 上一篇：[3分钟搞懂Claude Code](../06-claude-code/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂OpenCode](../08-opencode/README.md) →

@@ -1,6 +1,6 @@
 # 3分钟搞懂微软AI
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-30
+> ⭐⭐中级 · 更新于 2026-11-30
 >
 > Copilot 装进了 Office、Windows 和 GitHub，付费和常用的人却不多；撑起微软 AI 收入的是 Azure，OpenAI 和 Anthropic 都在上面租算力。本文讲清这三块业务，以及自研 MAI 为何主打便宜。
 
@@ -176,9 +176,7 @@ Azure 增长这么快，一个重要原因是**做模型的 AI 公司都在它�
 - GitHub Copilot：https://github.com/features/copilot
 - 微软投资者关系：https://www.microsoft.com/investor
 
-💬 **互动话题**：你的公司给你开通 Microsoft 365 Copilot 了吗？它真的帮你省下了时间，还是只是界面上多了一个按钮？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂OpenAI](../01-openai/README.md) - 微软投资最多的 AI 公司，也是 Azure 最大的客户之一
 - [3分钟搞懂Anthropic](../02-anthropic/README.md) - 微软的新伙伴，Copilot 里的 Claude 来自这里
@@ -216,4 +214,4 @@ Azure 增长这么快，一个重要原因是**做模型的 AI 公司都在它�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Meta AI](../04-meta-ai/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂xAI（SpaceXSI）](../06-xai/README.md) ➡️
+← 上一篇：[3分钟搞懂Meta AI](../04-meta-ai/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂xAI（SpaceXSI）](../06-xai/README.md) →

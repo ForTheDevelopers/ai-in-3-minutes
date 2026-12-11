@@ -1,6 +1,6 @@
 # 3分钟搞懂Agent界面协议(AG-UI/A2UI/MCP Apps)
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-10-20
+> ⭐⭐中级 · 更新于 2026-10-20
 >
 > Agent 界面协议解决的是 AI 怎么把按钮、表单展示给你，你点完又怎么传回给 AI。AG-UI 管消息传输、A2UI 管界面描述、MCP Apps 管第三方整包界面，本文讲清三者怎么叠着用、怎么选，以及界面交给 AI 生成后的安全问题。
 
@@ -143,9 +143,7 @@ MCP Apps 并不是凭空出现的，它吸收了社区项目 MCP-UI 和 OpenAI A
 
 **建议**：动手之前，以各项目的官方文档和 GitHub 仓库为准。
 
-💬 **互动话题**：你最希望哪个 AI 工具把“请回复序号选择”换成一个真正能点的界面？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂MCP](../../01-basics/08-mcp/README.md) - MCP Apps 所扩展的那个协议
 - [3分钟搞懂工具调用](../02-function-calling/README.md) - Agent 怎么调用工具
@@ -168,4 +166,4 @@ MCP Apps 并不是凭空出现的，它吸收了社区项目 MCP-UI 和 OpenAI A
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂A2A协议](../11-a2a/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂AI支付协议(AP2/x402)](../13-ai-payment-protocols/README.md) ➡️
+← 上一篇：[3分钟搞懂A2A协议](../11-a2a/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂AI支付协议(AP2/x402)](../13-ai-payment-protocols/README.md) →

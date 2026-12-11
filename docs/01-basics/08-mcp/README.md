@@ -1,6 +1,6 @@
 # 3分钟搞懂MCP
 
-> ⭐⭐需要一些基础 · 阅读时间 3分钟 · 更新于 2026-10-27
+> ⭐⭐中级 · 更新于 2026-10-27
 >
 > MCP是让AI应用用统一方式连接数据和工具的开放标准。这篇讲清楚它解决了什么问题，Host、Client、Server三个角色怎么配合，一次工具调用怎么走完，以及数据在本地和云端之间怎么流动。
 
@@ -92,14 +92,12 @@ MCP 采用客户端-服务器的结构，里面有三个角色：
 
 MCP 的规范和生态都在快速变化，支持的应用和服务也在不断增加。本文讲的是它的基本结构和思路，具体的功能细节和版本差异，请以官方文档为准。
 
-💬 **互动话题**：你希望 AI 连接哪些数据源？是公司内部的系统，还是个人的笔记和网盘？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - 3分钟搞懂大语言模型
 - [3分钟搞懂工具调用](../../09-agent-engineering/02-function-calling/README.md)
 
-📚 **资料来源**：
+**资料来源**：
 - Anthropic，《Introducing the Model Context Protocol》，2024 年 11 月（https://www.anthropic.com/news/model-context-protocol）
 - MCP 官方文档（https://modelcontextprotocol.io）
 - TechCrunch，《OpenAI adopts rival Anthropic's standard for connecting AI models to data》，2025 年 3 月 26 日
@@ -107,4 +105,4 @@ MCP 的规范和生态都在快速变化，支持的应用和服务也在不断�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Prompt工程](../07-prompt-engineering/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂AGI](../09-agi/README.md) ➡️
+← 上一篇：[3分钟搞懂Prompt工程](../07-prompt-engineering/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂AGI](../09-agi/README.md) →

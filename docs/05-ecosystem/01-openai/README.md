@@ -1,6 +1,6 @@
 # 3分钟搞懂OpenAI
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-30
+> ⭐入门 · 更新于 2026-11-30
 >
 > OpenAI 从非营利实验室一路变成估值 1.25 万亿美元的公司，几乎每一次转型都是因为算力太贵、钱不够用。本文按关键转折讲清它的公司结构、收入和算力投入，以及它在用户数上领先、收入却被 Anthropic 反超的原因。
 
@@ -183,9 +183,7 @@ OpenAI 是变化最快的 AI 公司之一，下面这些内容最容易过时：
 - ChatGPT：https://chatgpt.com
 - API 文档：https://platform.openai.com/docs
 
-💬 **互动话题**：ChatGPT 的用户比 Claude 多得多，收入却被 Anthropic 反超了，你觉得 OpenAI 靠广告和企业业务能追回来吗？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂GPT系列](../../03-models/01-gpt/README.md) - GPT 四个档位怎么选、ChatGPT 套餐和 API 价格
 - [3分钟搞懂Anthropic](../02-anthropic/README.md) - 由 OpenAI 前员工创立的最主要竞争对手
@@ -238,4 +236,4 @@ OpenAI 是变化最快的 AI 公司之一，下面这些内容最容易过时：
 
 ---
 
-[📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Anthropic](../02-anthropic/README.md) ➡️
+[返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Anthropic](../02-anthropic/README.md) →

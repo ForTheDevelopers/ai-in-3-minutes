@@ -1,6 +1,6 @@
 # 3分钟搞懂LangChain
 
-> ⭐⭐⭐进阶 · 阅读时间 3分钟 · 更新于 2026-11-16
+> ⭐⭐⭐进阶 · 更新于 2026-11-16
 >
 > LangChain 1.0 之后收敛成了专门做 Agent 的框架。本文用代码讲清 create_agent、记忆、中间件和两种 RAG 写法，三层框架怎么分工，以及它和其他框架怎么选。
 
@@ -326,9 +326,7 @@ LangChain 的核心用法从 1.0 之后已经比较稳定了，下面这些内�
 - v1 迁移指南：https://docs.langchain.com/oss/python/migrate/langchain-v1
 - GitHub：https://github.com/langchain-ai/langchain
 
-💬 **互动话题**：你用 LangChain 做过什么项目？从 0.x 升级到 1.x 的时候踩过哪些坑？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂AI Agent](../../02-core-capabilities/05-ai-agent/README.md) - LangChain 主要用来做的东西
 - [3分钟搞懂Agent Loop](../../09-agent-engineering/01-agent-loop/README.md) - create_agent 帮你写好的那个循环
@@ -362,4 +360,4 @@ LangChain 的核心用法从 1.0 之后已经比较稳定了，下面这些内�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Dify和扣子](../12-dify-and-coze/README.md) ｜ [📚 返回目录](../README.md)
+← 上一篇：[3分钟搞懂Dify和扣子](../12-dify-and-coze/README.md) ｜ [返回目录](../README.md)

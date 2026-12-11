@@ -1,6 +1,6 @@
 # 3分钟搞懂Harness
 
-> ⭐⭐⭐进阶 · 阅读时间 3分钟 · 更新于 2026-10-15
+> ⭐⭐⭐进阶 · 更新于 2026-10-15
 >
 > Harness 是包在大模型外面、让它真正能干活的那一整套程序：工具、运行环境、循环、权限和检查。本文讲清它由哪些部分组成、为什么同一个模型换一套 Harness 成绩能差十几分、这个词在 2026 年是怎么火起来的，以及模型变强以后它会怎么变。
 
@@ -142,9 +142,7 @@ Harness 工程还是一个很新的说法，变化比较快的是这些：
 
 **建议**：以你所用 Agent 产品的官方文档为准，本文只讲通用的思路。
 
-💬 **互动话题**：你用 AI 编程工具时，有没有哪条规则是被它“坑”过之后才写进项目说明文件里的？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Agent Loop](../01-agent-loop/README.md) - Harness 里驱动循环的那一部分
 - [3分钟搞懂上下文工程](../03-context-engineering/README.md) - Harness 里面的一层
@@ -169,4 +167,4 @@ Harness 工程还是一个很新的说法，变化比较快的是这些：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Agent记忆系统](../06-agent-memory/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Agent沙箱与权限](../08-sandbox-and-permissions/README.md) ➡️
+← 上一篇：[3分钟搞懂Agent记忆系统](../06-agent-memory/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Agent沙箱与权限](../08-sandbox-and-permissions/README.md) →

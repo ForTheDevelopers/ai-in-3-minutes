@@ -1,6 +1,6 @@
 # 3分钟搞懂Midjourney
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-12
+> ⭐入门 · 更新于 2026-11-12
 >
 > Midjourney 没拿过外部投资，靠订阅盈利，默认模型是 V8.2，V9 预计一个月内发布。本文讲清它审美强、听话弱的原因，思考模式和编辑模型补了什么，四档套餐怎么选，生成的图能不能商用，迪士尼官司打到哪一步，以及国内能用的同类工具。
 
@@ -176,9 +176,7 @@ Midjourney 的更新非常频繁，下面这些内容最容易过时：
 - 官网：https://www.midjourney.com
 - 更新日志：https://updates.midjourney.com
 
-💬 **互动话题**：你现在做 AI 配图主要用哪个工具？V9 发布之后，你会考虑回到 Midjourney 吗？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂生成式AI](../../02-core-capabilities/01-generative-ai/README.md) - AI 绘画背后的基本原理
 - [3分钟搞懂多模态AI](../../04-advanced/03-multimodal-ai/README.md) - AI 怎么同时理解文字和图片
@@ -209,4 +207,4 @@ Midjourney 的更新非常频繁，下面这些内容最容易过时：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Mistral AI](../07-mistral-ai/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂英伟达（NVIDIA）](../09-nvidia/README.md) ➡️
+← 上一篇：[3分钟搞懂Mistral AI](../07-mistral-ai/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂英伟达（NVIDIA）](../09-nvidia/README.md) →

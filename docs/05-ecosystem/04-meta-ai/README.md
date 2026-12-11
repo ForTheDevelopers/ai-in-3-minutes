@@ -1,6 +1,6 @@
 # 3分钟搞懂Meta AI
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-29
+> ⭐⭐中级 · 更新于 2026-11-29
 >
 > Meta 用 Llama 带火了开源大模型，2026 年又换成 Muse 品牌，半年里推出五款模型。本文讲清这些模型怎么区分、开源为什么变成了“晚一代再开放”，以及 Meta 怎么从只靠广告，开始直接卖 AI。
 
@@ -156,9 +156,7 @@ Meta 的 AI 业务在 2025 到 2026 年间变动得非常快，下面这些内�
 - Meta 开发者平台（Muse API、Muse Code）：https://dev.meta.ai
 - Meta 在 Hugging Face 上的开放权重模型：https://huggingface.co/meta-models
 
-💬 **互动话题**：Meta 现在“最新的不开放，上一代再开放”，你觉得晚几个月开放的模型，对开发者还有多大吸引力？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Llama](../../03-models/05-llama/README.md) - Llama 模型本身的介绍
 - [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开源模型怎么选
@@ -189,4 +187,4 @@ Meta 的 AI 业务在 2025 到 2026 年间变动得非常快，下面这些内�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Google AI](../03-google-ai/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂微软AI](../05-microsoft-ai/README.md) ➡️
+← 上一篇：[3分钟搞懂Google AI](../03-google-ai/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂微软AI](../05-microsoft-ai/README.md) →

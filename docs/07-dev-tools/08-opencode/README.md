@@ -1,6 +1,6 @@
 # 3分钟搞懂OpenCode
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-13
+> ⭐⭐中级 · 更新于 2026-11-13
 >
 > OpenCode 是 MIT 协议开源的编程 Agent，能接 200 多家模型服务商，含国产和本地模型。本文讲清它和 Claude Code、Codex 的区别、模型的三种接法，以及默认全放行的权限和 Console 密钥泄露怎么应对。
 
@@ -176,9 +176,7 @@ OpenCode 更新非常频繁，下面这些内容最容易变化：
 - 更新日志：https://opencode.ai/changelog
 - GitHub 仓库：https://github.com/anomalyco/opencode
 
-💬 **互动话题**：如果你用过 OpenCode，你给 build 和 plan 分别配了什么模型？有没有哪个国产模型在它里面跑长任务的表现让你满意，或者让你失望？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) - OpenCode 和 Copilot、Cursor 这些工具怎么选
 - [3分钟搞懂Claude Code](../06-claude-code/README.md) - Anthropic 自家的编程 Agent，权限模式更细
@@ -209,4 +207,4 @@ OpenCode 更新非常频繁，下面这些内容最容易变化：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Codex](../07-codex/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Pi](../09-pi/README.md) ➡️
+← 上一篇：[3分钟搞懂Codex](../07-codex/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Pi](../09-pi/README.md) →

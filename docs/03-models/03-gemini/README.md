@@ -1,6 +1,6 @@
 # 3分钟搞懂Gemini
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-03
+> ⭐入门 · 更新于 2026-11-03
 >
 > Gemini 既是 Google 的模型家族，也是一款月活超 10 亿的 App。本文讲清它原生多模态和长上下文强在哪，Gemini 4 Argon、Pro、Flash 怎么区分，订阅和 API 的价格，以及哪些模型马上要下线。
 
@@ -186,9 +186,7 @@ Gemini 是更新最快的模型家族之一，下面这些内容最容易过时�
 
 **建议**：使用前先去 Gemini API 的价格页和更新日志确认一下。
 
-💬 **互动话题**：你有没有试过把一整段视频或者一份很长的 PDF 丢给 AI？效果怎么样？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Google AI](../../05-ecosystem/03-google-ai/README.md) - Gemini 背后的公司全貌
 - [3分钟搞懂多模态AI](../../04-advanced/03-multimodal-ai/README.md) - Gemini 最核心的能力
@@ -217,4 +215,4 @@ Gemini 是更新最快的模型家族之一，下面这些内容最容易过时�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Claude](../02-claude/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Grok](../04-grok/README.md) ➡️
+← 上一篇：[3分钟搞懂Claude](../02-claude/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Grok](../04-grok/README.md) →

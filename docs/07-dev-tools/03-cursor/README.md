@@ -1,6 +1,6 @@
 # 3分钟搞懂Cursor
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-13
+> ⭐⭐中级 · 更新于 2026-11-13
 >
 > Cursor 是基于 VS Code 的 AI 编程软件，现在主打管理多个 Agent。被 SpaceX 收购后，自家模型换成 Grok 和 Composer，套餐并入 X 订阅，OpenAI 宣布断供。本文讲清用法、收费和国内使用的问题。
 
@@ -167,9 +167,7 @@ Grok 和 Composer 这两个自家模型在国内能不能稳定使用，Cursor �
 
 Cursor 是变化最快的 AI 编程工具之一，几乎每周都有更新。下面几项最容易过时：OpenAI 模型在 Cursor 里的最终截止日期；The X Subscription 各档的价格和用量倍数；Grok 和 Composer 的版本号；第三方模型的计费规则。动手之前，建议先看一眼 Cursor 官网的价格页和更新日志。
 
-💬 **互动话题**：收购之后，Claude 这类模型要在 30 美元订阅之外另付 API 费用，你会继续留在 Cursor，还是换到 Claude Code、Codex 这类模型厂商自己的工具？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) - Cursor 和 Copilot、Claude Code 这些工具怎么选
 - [3分钟搞懂Claude Code](../06-claude-code/README.md) - Anthropic 的编程 Agent，主打终端
@@ -207,4 +205,4 @@ Cursor 是变化最快的 AI 编程工具之一，几乎每周都有更新。下
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Trae](../04-trae/README.md) ➡️
+← 上一篇：[3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Trae](../04-trae/README.md) →

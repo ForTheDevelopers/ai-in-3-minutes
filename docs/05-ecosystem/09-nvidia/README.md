@@ -1,6 +1,6 @@
 # 3分钟搞懂英伟达（NVIDIA）
 
-> ⭐⭐中级 · 阅读时间 6分钟 · 更新于 2026-11-12
+> ⭐⭐中级 · 更新于 2026-11-12
 >
 > 英伟达单季收入已经做到 962 亿美元，九成以上来自卖给 AI 公司的数据中心算力。本文讲清它卖的到底是什么、CUDA 为什么难被替代、中国市场怎么丢掉的，以及黄仁勋辞职后它面临哪些风险。
 
@@ -168,9 +168,7 @@ GPU 最初只是用来渲染游戏画面的。画一帧画面，需要同时算�
 - 英伟达投资者关系：https://investor.nvidia.com
 - 英伟达新闻中心：https://nvidianews.nvidia.com
 
-💬 **互动话题**：没有了黄仁勋的英伟达，你觉得还能保持现在的领先地位吗？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂AI算力和GPU](../../04-advanced/07-compute-and-gpu/README.md) - GPU 为什么适合 AI、怎么看一张卡的参数，以及国产 AI 芯片
 - [3分钟搞懂训练和推理](../../01-basics/05-training-and-inference/README.md) - 为什么英伟达的重心从训练转向了推理
@@ -201,4 +199,4 @@ GPU 最初只是用来渲染游戏画面的。画一帧画面，需要同时算�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Midjourney](../08-midjourney/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂中国AI公司版图](../10-china-ai-landscape/README.md) ➡️
+← 上一篇：[3分钟搞懂Midjourney](../08-midjourney/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂中国AI公司版图](../10-china-ai-landscape/README.md) →

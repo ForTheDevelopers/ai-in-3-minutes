@@ -1,6 +1,6 @@
 # 3分钟搞懂WorkBuddy
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-16
+> ⭐入门 · 更新于 2026-11-16
 >
 > WorkBuddy 是腾讯 3 月推出的桌面办公智能体，一句话派活，它自己读文件、拆步骤、交付文档和表格。半年多里它加了手机派活、企业版、开放平台和 AI 专属卡，正变成腾讯办公产品的总入口。本文讲清它能做什么、和同类的区别、用时注意什么。
 
@@ -174,9 +174,7 @@ WorkBuddy 平均两三天就更新一个版本，下面这些信息最容易变�
 
 动手之前，建议先看一眼 WorkBuddy 官网的更新日志和应用里的「订阅和用量」页面。
 
-💬 **互动话题**：WorkBuddy 能在你下班后接着替你干活，也能用一张专属卡替你付钱。你最愿意先交给它哪件事？哪件事你觉得无论如何都要自己来做？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂AI办公助手](../../06-applications/02-ai-office-assistant/README.md) - 嵌在 WPS、腾讯文档里的 AI，和 WorkBuddy 是两类产品
 - [3分钟搞懂OpenClaw](../01-openclaw/README.md) - 开源自部署的「龙虾」，WorkBuddy 兼容它的技能
@@ -218,4 +216,4 @@ WorkBuddy 平均两三天就更新一个版本，下面这些信息最容易变�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂OpenClaw](../01-openclaw/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Hermes Agent](../03-hermes-agent/README.md) ➡️
+← 上一篇：[3分钟搞懂OpenClaw](../01-openclaw/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Hermes Agent](../03-hermes-agent/README.md) →

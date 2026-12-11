@@ -1,6 +1,6 @@
 # 3分钟搞懂Trae
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-16
+> ⭐入门 · 更新于 2026-11-16
 >
 > Trae 是字节的 AI 编程软件，10 月 TraeCode 和 TraeWork 合并成新 TRAE。国内版改为积分制，海外版按美元用量计费、已没有 Claude。本文讲清窗口和模式怎么分、两个版本差在哪、免费还够不够用。
 
@@ -129,9 +129,7 @@ TRAE 和 Cursor 都是在 VS Code 基础上改造的 AI 编程软件，形态很
 
 TRAE 是改动最频繁的 AI 编程工具之一，下面几项最容易过时：积分的获取规则和各档套餐价格；内置模型列表；海外版各档的用量和开放地区；新版 TRAE 的灰度推送进度。官方文档也提到，代码库索引功能正在逐步下线。动手之前，建议先看一眼官方文档里的「套餐与计费」和「更新日志」。
 
-💬 **互动话题**：TRAE 国内版从免费改成积分制之后，你是天天签到继续用免费额度，还是接上自己的 DeepSeek、Kimi API Key，或者干脆买会员？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂AI代码助手](../02-ai-code-assistant/README.md) - TRAE 和 Cursor、Copilot、Claude Code 这些工具怎么选
 - [3分钟搞懂Cursor](../03-cursor/README.md) - 同样基于 VS Code 的 AI 编程软件，TRAE 最常被拿来比较的对象
@@ -165,4 +163,4 @@ TRAE 是改动最频繁的 AI 编程工具之一，下面几项最容易过时�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Cursor](../03-cursor/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂国产AI编程工具](../05-chinese-ai-coding-tools/README.md) ➡️
+← 上一篇：[3分钟搞懂Cursor](../03-cursor/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂国产AI编程工具](../05-chinese-ai-coding-tools/README.md) →

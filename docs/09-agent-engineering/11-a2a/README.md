@@ -1,6 +1,6 @@
 # 3分钟搞懂A2A协议
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-10-20
+> ⭐⭐中级 · 更新于 2026-10-20
 >
 > A2A 是让不同公司、不同框架的 AI Agent 互相发现、派活和协作的开放协议。本文讲清 Agent Card 怎么让 Agent 找到彼此、任务为什么要设计成可以中途反问的长流程、它和 MCP 怎么分工，以及协议本身解决不了哪些问题。
 
@@ -137,9 +137,7 @@ A2A 的核心设计（Agent Card、任务状态、不透明执行）在 v1.0 之
 
 **建议**：动手之前，以 A2A 官方规范和你所用框架的文档为准。
 
-💬 **互动话题**：如果你公司的系统都变成了 Agent，你最想让哪两个“部门”的 Agent 直接对话？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂MCP](../../01-basics/08-mcp/README.md) - Agent 连接工具和数据的标准
 - [3分钟搞懂多智能体协作](../10-multi-agent/README.md) - 任务什么时候值得拆给多个 Agent
@@ -160,4 +158,4 @@ A2A 的核心设计（Agent Card、任务状态、不透明执行）在 v1.0 之
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂多智能体协作](../10-multi-agent/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Agent界面协议(AG-UI/A2UI/MCP Apps)](../12-agent-ui-protocols/README.md) ➡️
+← 上一篇：[3分钟搞懂多智能体协作](../10-multi-agent/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Agent界面协议(AG-UI/A2UI/MCP Apps)](../12-agent-ui-protocols/README.md) →

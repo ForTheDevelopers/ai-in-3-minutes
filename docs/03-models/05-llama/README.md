@@ -1,6 +1,6 @@
 # 3分钟搞懂Llama
 
-> ⭐⭐需要一些基础 · 阅读时间 3分钟 · 更新于 2026-11-03
+> ⭐⭐中级 · 更新于 2026-11-03
 >
 > Llama 是 Meta 放出权重、人人可下载的大模型系列，带火了 llama.cpp、Ollama 这条本地部署的路。但 Llama 4 之后 Meta 改走 Muse 系列，Llama 已经不再是 Meta 的主力模型。本文讲清它的来历、许可证限制、现状，以及 2026 年该怎么用。
 
@@ -148,9 +148,7 @@ Meta 只是没有再发布新的 Llama，旧版本照样可以下载使用，lla
 
 **建议**：正式商用之前，先去 Meta 官网和 Hugging Face 模型页面核对最新的许可证。
 
-💬 **互动话题**：你在自己电脑上跑过本地大模型吗？用的是 Llama，还是千问、DeepSeek 这些模型？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开放模型的整体格局
 - [3分钟搞懂Qwen](../07-qwen/README.md) - 衍生模型数量超过 Llama 的国产开放模型
@@ -172,4 +170,4 @@ Meta 只是没有再发布新的 Llama，旧版本照样可以下载使用，lla
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Grok](../04-grok/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂DeepSeek模型](../06-deepseek-models/README.md) ➡️
+← 上一篇：[3分钟搞懂Grok](../04-grok/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂DeepSeek模型](../06-deepseek-models/README.md) →

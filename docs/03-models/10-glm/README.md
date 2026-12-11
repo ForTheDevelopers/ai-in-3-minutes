@@ -1,6 +1,6 @@
 # 3分钟搞懂GLM
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-12-03
+> ⭐⭐中级 · 更新于 2026-12-03
 >
 > GLM 一年发了六个主要版本，全新的基座只有两个。本文讲清 GLM-5.3 怎么靠后训练变强、GLM-5.4 让同一组层算两遍是什么意思、Flash 为什么不是缩水版，以及 GLM-5.3 为何不再是纯 MIT 协议、编程套餐积分怎么省。
 
@@ -165,9 +165,7 @@ GLM 基本两三个月就会更新一代，下面这些内容最容易过时：
 - Z.ai（海外）：https://z.ai
 - GLM 模型权重：https://huggingface.co/zai-org
 
-💬 **互动话题**：你用 GLM 写代码时，一般是让 GLM-5.4 包办所有任务，还是会把简单的活分给 Flash？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂智谱](../../05-ecosystem/16-zhipu/README.md) - GLM 背后的公司，编程套餐怎么把它的收入结构翻了过来
 - [3分钟搞懂国产AI编程工具](../../07-dev-tools/05-chinese-ai-coding-tools/README.md) - 国产模型和编程工具怎么搭配使用
@@ -199,4 +197,4 @@ GLM 基本两三个月就会更新一代，下面这些内容最容易过时：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Kimi](../09-kimi/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂MiniMax模型](../11-minimax-models/README.md) ➡️
+← 上一篇：[3分钟搞懂Kimi](../09-kimi/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂MiniMax模型](../11-minimax-models/README.md) →

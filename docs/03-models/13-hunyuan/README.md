@@ -1,6 +1,6 @@
 # 3分钟搞懂混元
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-12-05
+> ⭐⭐中级 · 更新于 2026-12-05
 >
 > 混元是腾讯的模型家族，语言、图像、3D、视频、翻译都有。本文讲清 Hy 和 Hunyuan 两套名字怎么对应、Hy4 的开源协议其实不是 Apache 2.0，以及 3D、图像的开源版和最新版为什么不是同一个。
 
@@ -138,9 +138,7 @@ Hy4 是开源的，下载权重不收授权费，但这不代表用起来就是�
 - 腾讯混元：https://hunyuan.tencent.com
 - Hugging Face 腾讯主页：https://huggingface.co/tencent
 
-💬 **互动话题**：如果用混元3D 生成一个 3D 模型，你最想先拿什么图片试试？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂腾讯AI](../../05-ecosystem/13-tencent-ai/README.md) - 混元背后，腾讯的 AI 产品和钱花在了哪里
 - [3分钟搞懂WorkBuddy](../../10-ai-agent-products/02-workbuddy/README.md) - 混元用量最大的产品
@@ -172,4 +170,4 @@ Hy4 是开源的，下载权重不收授权费，但这不代表用起来就是�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂文心大模型](../12-ernie/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂开源大模型](../14-open-source-llm/README.md) ➡️
+← 上一篇：[3分钟搞懂文心大模型](../12-ernie/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂开源大模型](../14-open-source-llm/README.md) →

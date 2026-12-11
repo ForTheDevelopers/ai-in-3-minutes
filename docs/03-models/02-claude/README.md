@@ -1,6 +1,6 @@
 # 3分钟搞懂Claude
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-11-02
+> ⭐入门 · 更新于 2026-11-02
 >
 > Claude 现在分成 Fable、Opus、Sonnet、Haiku 四档，最贵和最便宜的单价差了 100 倍。本文讲清四个档位怎么选、Fable 和 Mythos 的区别、订阅套餐和 API 的真实价格，以及国内用户要注意的限制。
 
@@ -211,9 +211,7 @@ Claude 是更新最快的模型之一，下面这些内容最容易过时：
 
 **建议**：使用前先去 claude.com/pricing 和 Claude 官方文档确认一下。
 
-💬 **互动话题**：你现在主要用 Claude 的哪个档位？有没有发现某些任务用 Sonnet 甚至 Haiku 就完全够了？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂GPT系列](../01-gpt/README.md) - Claude 的主要竞争对手
 - [3分钟搞懂大语言模型](../../01-basics/04-llm/README.md) - Claude 背后的基本原理
@@ -240,4 +238,4 @@ Claude 是更新最快的模型之一，下面这些内容最容易过时：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂GPT系列](../01-gpt/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Gemini](../03-gemini/README.md) ➡️
+← 上一篇：[3分钟搞懂GPT系列](../01-gpt/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Gemini](../03-gemini/README.md) →

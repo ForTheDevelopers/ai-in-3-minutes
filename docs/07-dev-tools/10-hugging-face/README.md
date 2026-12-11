@@ -1,6 +1,6 @@
 # 3分钟搞懂Hugging Face
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-12
+> ⭐⭐中级 · 更新于 2026-11-12
 >
 > Hugging Face 托管着 300 多万个开源模型，是下载和部署开源 AI 的第一站。本文讲清模型仓库里有什么、Transformers 三行代码背后做了什么、不配显卡和在国内怎么用，以及英伟达约 129 亿美元收购的影响。
 
@@ -277,9 +277,7 @@ Hugging Face 的变化很快，下面这些内容最容易过时：
 - 文档：https://huggingface.co/docs
 - 免费课程：https://huggingface.co/learn
 
-💬 **互动话题**：你第一次在 Hugging Face 上下载的模型是哪一个？英伟达收购之后，你还放心把它当作中立平台吗？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Transformer](../../01-basics/03-transformer/README.md) - Transformers 库名字的由来，也是大部分模型的底层架构
 - [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - Hub 上最热门的那批模型都有哪些
@@ -309,4 +307,4 @@ Hugging Face 的变化很快，下面这些内容最容易过时：
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Pi](../09-pi/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Ollama](../11-ollama/README.md) ➡️
+← 上一篇：[3分钟搞懂Pi](../09-pi/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Ollama](../11-ollama/README.md) →

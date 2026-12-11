@@ -1,6 +1,6 @@
 # 3分钟搞懂Pi
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-15
+> ⭐⭐中级 · 更新于 2026-11-15
 >
 > Pi 是 Mario Zechner 写的开源编程 Agent，默认只给模型读、写、编辑、执行命令 4 个工具，缺的功能让它自己写扩展补上。本文讲清它为什么做减法、1.0 加回 MCP 其实没有违背初衷，以及它和 OpenClaw 现在的关系。
 
@@ -175,9 +175,7 @@ powershell -c "irm https://pi.dev/install.ps1 | iex"
 - 官网和文档：https://pi.dev
 - GitHub 仓库：https://github.com/earendil-works/pi
 
-💬 **互动话题**：如果只给你的编程 Agent 留 4 个工具，你觉得哪个功能是你最离不开、一定会自己装回去的？是计划模式、子代理，还是动手前的权限确认？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Harness](../../09-agent-engineering/07-harness/README.md) - Pi 自称「Agent Harness」，先弄懂 Harness 指的是什么
 - [3分钟搞懂上下文工程](../../09-agent-engineering/03-context-engineering/README.md) - Pi 做减法，本质上是在管上下文里放什么
@@ -210,4 +208,4 @@ powershell -c "irm https://pi.dev/install.ps1 | iex"
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂OpenCode](../08-opencode/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Hugging Face](../10-hugging-face/README.md) ➡️
+← 上一篇：[3分钟搞懂OpenCode](../08-opencode/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Hugging Face](../10-hugging-face/README.md) →

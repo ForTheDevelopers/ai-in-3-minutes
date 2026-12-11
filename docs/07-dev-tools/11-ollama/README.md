@@ -1,6 +1,6 @@
 # 3分钟搞懂Ollama
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-12
+> ⭐⭐中级 · 更新于 2026-11-12
 >
 > Ollama 是在自己电脑上运行开源大模型的工具。本文讲清一条命令背后它做了什么、多大内存能跑多大模型、上下文长度这个常见的坑、本地 API 怎么接进代码和 Claude Code，以及云模型收费和端口暴露的安全风险。
 
@@ -350,9 +350,7 @@ Ollama 的更新非常频繁，几乎每周都会发布新版本，下面这些�
 - 官方文档：https://docs.ollama.com
 - GitHub：https://github.com/ollama/ollama
 
-💬 **互动话题**：你在本地跑过哪个模型？用的是什么配置，速度和效果能满足日常使用吗？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - Ollama 上能跑的模型都从哪来、怎么挑
 - [3分钟搞懂模型量化](../../04-advanced/11-quantization/README.md) - 模型为什么能压缩到普通电脑放得下
@@ -383,4 +381,4 @@ Ollama 的更新非常频繁，几乎每周都会发布新版本，下面这些�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂Hugging Face](../10-hugging-face/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Dify和扣子](../12-dify-and-coze/README.md) ➡️
+← 上一篇：[3分钟搞懂Hugging Face](../10-hugging-face/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Dify和扣子](../12-dify-and-coze/README.md) →

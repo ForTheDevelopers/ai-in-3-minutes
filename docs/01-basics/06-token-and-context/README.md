@@ -1,6 +1,6 @@
 # 3分钟搞懂Token和上下文
 
-> ⭐⭐需要一些基础 · 阅读时间 3分钟 · 更新于 2026-10-27
+> ⭐⭐中级 · 更新于 2026-10-27
 >
 > Token 是大模型计量文字的最小单位，上下文窗口是它一次能处理的总量。这篇讲清楚两者怎么计算，为什么窗口越大不一定越好，以及怎样少花钱、少出现"AI 忘事"。
 
@@ -98,16 +98,14 @@ Token 按量计费，通常输入和输出分开定价，而且输出的单价�
 
 上下文窗口、分词器和价格都在快速变化，文中的数字只作为量级参考，实际以各家官方文档为准。
 
-💬 **互动话题**：你有没有遇到过 AI 聊久了就忘掉前面设定的情况？
-
-📖 **相关阅读**：
+**相关阅读**：
 - [3分钟搞懂大语言模型](../04-llm/README.md)
 - [3分钟搞懂Prompt工程](../07-prompt-engineering/README.md)
 - [3分钟搞懂提示词缓存](../../09-agent-engineering/05-prompt-caching/README.md)
 - [3分钟搞懂上下文工程](../../09-agent-engineering/03-context-engineering/README.md)
 - [3分钟搞懂向量数据库](../../04-advanced/06-vector-database/README.md)
 
-📚 **资料来源**：
+**资料来源**：
 - Chroma Research，《Context Rot》，2025 年 7 月 14 日发布（测试 18 个大模型）
 - 第三方汇总的 2026 年大模型上下文窗口对比（如 morphllm 的对比文章），数字因来源而异
 - 第三方对 OpenAI o200k_base 分词器中文 Token 比例的测算
@@ -115,4 +113,4 @@ Token 按量计费，通常输入和输出分开定价，而且输出的单价�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂训练和推理](../05-training-and-inference/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Prompt工程](../07-prompt-engineering/README.md) ➡️
+← 上一篇：[3分钟搞懂训练和推理](../05-training-and-inference/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Prompt工程](../07-prompt-engineering/README.md) →

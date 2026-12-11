@@ -1,6 +1,6 @@
 # 3分钟搞懂xAI（SpaceXSI）
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-30
+> ⭐⭐中级 · 更新于 2026-11-30
 >
 > xAI 是马斯克 2023 年创办的 AI 公司，并入 SpaceX 后两次改名，现在叫 SpaceXSI。它的 Grok 还在追赶第一梯队，把超算租给 Anthropic 和 Google 反而成了 SpaceX 最大的收入来源。本文讲清这个转变是怎么发生的。
 
@@ -145,9 +145,7 @@ Grok 和 X 目前都**不对中国内地用户提供服务**。Cursor 在国内�
 - SpaceXSI 官网：https://x.ai
 - Grok：https://grok.com
 
-💬 **互动话题**：如果自己的模型暂时追不上第一梯队，把机房租给竞争对手，你觉得是聪明的选择，还是在给对手送弹药？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Grok](../../03-models/04-grok/README.md) - Grok 各版本的变化、订阅方案和 API 价格
 - [3分钟搞懂Anthropic](../02-anthropic/README.md) - Colossus 1 最大的租户
@@ -185,4 +183,4 @@ Grok 和 X 目前都**不对中国内地用户提供服务**。Cursor 在国内�
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂微软AI](../05-microsoft-ai/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Mistral AI](../07-mistral-ai/README.md) ➡️
+← 上一篇：[3分钟搞懂微软AI](../05-microsoft-ai/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Mistral AI](../07-mistral-ai/README.md) →

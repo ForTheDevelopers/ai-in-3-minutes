@@ -1,6 +1,6 @@
 # 3分钟搞懂月之暗面(Kimi)
 
-> ⭐入门 · 阅读时间 3分钟 · 更新于 2026-12-01
+> ⭐入门 · 更新于 2026-12-01
 >
 > 月之暗面 2024 年靠长文本和大量买量把 Kimi 做成爆款，DeepSeek 出来后停掉投放、转向开源，2026 年凭 K3 让年化收入两个月从 3 亿美元涨到 10 亿美元以上。本文讲清它换了哪一批客户、开源协议为什么收紧，以及上市前要看的风险。
 
@@ -138,9 +138,7 @@ K3 发布时被称为参数规模最大的开源模型，在 Artificial Analysis
 - Kimi 开放平台：https://platform.moonshot.cn
 - Kimi 的 Hugging Face 主页：https://huggingface.co/moonshotai
 
-💬 **互动话题**：你现在还用 Kimi 吗？是用 App 读文档，还是把它的模型接进了编程工具里？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂Kimi](../../03-models/09-kimi/README.md) - K 系列每一代多了什么，K3 许可证和三种用法怎么选
 - [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开放权重的模型怎么用、许可证有什么区别
@@ -173,4 +171,4 @@ K3 发布时被称为参数规模最大的开源模型，在 Artificial Analysis
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂智谱(GLM)](../16-zhipu/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂MiniMax(海螺AI)](../18-minimax/README.md) ➡️
+← 上一篇：[3分钟搞懂智谱(GLM)](../16-zhipu/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂MiniMax(海螺AI)](../18-minimax/README.md) →

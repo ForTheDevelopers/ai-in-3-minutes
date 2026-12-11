@@ -1,6 +1,6 @@
 # 3分钟搞懂Mistral AI
 
-> ⭐⭐中级 · 阅读时间 3分钟 · 更新于 2026-11-27
+> ⭐⭐中级 · 更新于 2026-11-27
 >
 > Mistral AI 是欧洲最有代表性的大模型公司，估值超过 210 亿欧元。本文讲它从开源小模型做到 1 万亿参数 Large 4、协议为什么收紧、怎么靠企业和政府赚钱、为什么开始自建算力，以及“主权 AI”到底在争什么。
 
@@ -142,9 +142,7 @@ Vibe 没有面向国内用户提供服务，但 Mistral 的开放权重模型可
 > 官网：https://mistral.ai
 > Vibe：https://chat.mistral.ai
 
-💬 **互动话题**：Mistral Large 4 开放了权重，但要求云厂商转售前先签商业授权。你觉得这还算“开源”吗？如果你在选模型，这个条款会影响你的选择吗？
-
-📖 **相关阅读**：
+**相关阅读**：
 
 - [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开源和开放权重的区别，以及开源模型的整体格局
 - [3分钟搞懂AI监管政策](../../08-business-ethics/06-ai-regulation/README.md) - 欧盟 AI 法案对 Mistral 的影响
@@ -176,4 +174,4 @@ Vibe 没有面向国内用户提供服务，但 Mistral 的开放权重模型可
 
 ---
 
-⬅️ 上一篇：[3分钟搞懂xAI（SpaceXSI）](../06-xai/README.md) ｜ [📚 返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Midjourney](../08-midjourney/README.md) ➡️
+← 上一篇：[3分钟搞懂xAI（SpaceXSI）](../06-xai/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Midjourney](../08-midjourney/README.md) →
