@@ -188,8 +188,8 @@ Gemini 是更新最快的模型家族之一，下面这些内容最容易过时�
 
 **相关阅读**：
 
-- [3分钟搞懂Google AI](../../05-ecosystem/03-google-ai/README.md) - Gemini 背后的公司全貌
-- [3分钟搞懂多模态AI](../../04-advanced/03-multimodal-ai/README.md) - Gemini 最核心的能力
+- [3分钟搞懂Google AI](../../04-ecosystem/03-google-ai/README.md) - Gemini 背后的公司全貌
+- [3分钟搞懂多模态AI](../../06-advanced/03-multimodal-ai/README.md) - Gemini 最核心的能力
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - 100 万 token 是什么概念
 - [3分钟搞懂GPT系列](../01-gpt/README.md) - 最主要的竞争对手
 - [3分钟搞懂Claude](../02-claude/README.md) - 另一个主流模型

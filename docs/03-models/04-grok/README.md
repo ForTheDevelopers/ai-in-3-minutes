@@ -191,9 +191,9 @@ Grok 是变化最快的模型之一，下面这些内容最容易过时：
 - [3分钟搞懂Claude](../02-claude/README.md) - Grok 跑分时最常对比的对手
 - [3分钟搞懂Gemini](../03-gemini/README.md) - Google 的旗舰模型
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 可以自己部署的模型
-- [3分钟搞懂AI搜索引擎](../../06-applications/01-ai-search/README.md) - 实时信息 + AI 的另一种形态
-- [3分钟搞懂多智能体协作](../../09-agent-engineering/10-multi-agent/README.md) - Grok Heavy 让多个 Agent 一起干活的原理
-- [3分钟搞懂Agent沙箱与权限](../../09-agent-engineering/08-sandbox-and-permissions/README.md) - 用编程 Agent 时怎么保护代码和密钥
+- [3分钟搞懂AI搜索引擎](../../05-applications/01-ai-search/README.md) - 实时信息 + AI 的另一种形态
+- [3分钟搞懂多智能体协作](../../07-agent-engineering/10-multi-agent/README.md) - Grok Heavy 让多个 Agent 一起干活的原理
+- [3分钟搞懂Agent沙箱与权限](../../07-agent-engineering/08-sandbox-and-permissions/README.md) - 用编程 Agent 时怎么保护代码和密钥
 
 **资料来源**：
 

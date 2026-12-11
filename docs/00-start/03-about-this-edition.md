@@ -7,7 +7,7 @@
 | 书名 | 3分钟搞懂AI |
 | 版本 | v1.0 |
 | 定稿日期 | 2026 年 12 月 |
-| 收录范围 | 10 章，109 篇文章 |
+| 收录范围 | 10 章，110 篇文章 |
 | 知识截止 | 2026 年 12 月，各篇的具体截止日期以篇首的更新日期为准 |
 | 线上版 | https://devclub.cc/series/3min-ai |
 | 源文件与勘误 | https://github.com/ForTheDevelopers/ai-in-3-minutes |

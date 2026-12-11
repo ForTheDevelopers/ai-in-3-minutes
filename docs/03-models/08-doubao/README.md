@@ -215,10 +215,10 @@ print(resp.usage)
 - [3分钟搞懂文心大模型](../12-ernie/README.md) - 同样走闭源 API 路线的百度大模型
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开放权重和只卖 API 有什么区别
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - API 按什么计费
-- [3分钟搞懂提示词缓存](../../09-agent-engineering/05-prompt-caching/README.md) - 缓存命中为什么能省这么多钱
-- [3分钟搞懂推理模型](../../04-advanced/01-reasoning-models/README.md) - 深度思考是怎么回事，为什么会多花钱
-- [3分钟搞懂AI图像生成](../../06-applications/04-ai-image-generation/README.md) - Seedream 这类图像模型的整体情况
-- [3分钟搞懂AI视频生成](../../06-applications/05-ai-video-generation/README.md) - Seedance 这类视频模型的整体情况
+- [3分钟搞懂提示词缓存](../../07-agent-engineering/05-prompt-caching/README.md) - 缓存命中为什么能省这么多钱
+- [3分钟搞懂推理模型](../../06-advanced/01-reasoning-models/README.md) - 深度思考是怎么回事，为什么会多花钱
+- [3分钟搞懂AI图像生成](../../05-applications/04-ai-image-generation/README.md) - Seedream 这类图像模型的整体情况
+- [3分钟搞懂AI视频生成](../../05-applications/05-ai-video-generation/README.md) - Seedance 这类视频模型的整体情况
 
 **资料来源**：
 

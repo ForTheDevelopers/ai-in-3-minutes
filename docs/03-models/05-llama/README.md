@@ -152,9 +152,9 @@ Meta 只是没有再发布新的 Llama，旧版本照样可以下载使用，lla
 
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开放模型的整体格局
 - [3分钟搞懂Qwen](../07-qwen/README.md) - 衍生模型数量超过 Llama 的国产开放模型
-- [3分钟搞懂Ollama](../../07-dev-tools/11-ollama/README.md) - 一条命令在本机跑大模型
-- [3分钟搞懂模型量化](../../04-advanced/11-quantization/README.md) - 大模型为什么能塞进普通电脑
-- [3分钟搞懂AI微调和LoRA](../../04-advanced/08-fine-tuning-and-lora/README.md) - 怎么把 Llama 调成专属模型
+- [3分钟搞懂Ollama](../../09-dev-tools/12-ollama/README.md) - 一条命令在本机跑大模型
+- [3分钟搞懂模型量化](../../06-advanced/11-quantization/README.md) - 大模型为什么能塞进普通电脑
+- [3分钟搞懂AI微调和LoRA](../../06-advanced/08-fine-tuning-and-lora/README.md) - 怎么把 Llama 调成专属模型
 
 **资料来源**：
 

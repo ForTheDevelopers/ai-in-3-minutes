@@ -140,12 +140,12 @@ Hy4 是开源的，下载权重不收授权费，但这不代表用起来就是�
 
 **相关阅读**：
 
-- [3分钟搞懂腾讯AI](../../05-ecosystem/13-tencent-ai/README.md) - 混元背后，腾讯的 AI 产品和钱花在了哪里
-- [3分钟搞懂WorkBuddy](../../10-ai-agent-products/02-workbuddy/README.md) - 混元用量最大的产品
+- [3分钟搞懂腾讯AI](../../04-ecosystem/13-tencent-ai/README.md) - 混元背后，腾讯的 AI 产品和钱花在了哪里
+- [3分钟搞懂WorkBuddy](../../08-ai-agent-products/02-workbuddy/README.md) - 混元用量最大的产品
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开放权重和各种开源协议的区别
 - [3分钟搞懂Qwen](../07-qwen/README.md) - 另一家走开源路线的大厂模型
-- [3分钟搞懂AI图像生成](../../06-applications/04-ai-image-generation/README.md) - 混元图像所在的赛道
-- [3分钟搞懂模型量化](../../04-advanced/11-quantization/README.md) - FP8 这类压缩版本是怎么回事
+- [3分钟搞懂AI图像生成](../../05-applications/04-ai-image-generation/README.md) - 混元图像所在的赛道
+- [3分钟搞懂模型量化](../../06-advanced/11-quantization/README.md) - FP8 这类压缩版本是怎么回事
 
 **资料来源**：
 

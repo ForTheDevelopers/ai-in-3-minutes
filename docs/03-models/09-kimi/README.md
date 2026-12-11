@@ -191,13 +191,13 @@ Kimi 基本两三个月就会更新一代模型，下面这些内容最容易过
 
 **相关阅读**：
 
-- [3分钟搞懂月之暗面](../../05-ecosystem/17-moonshot-ai/README.md) - Kimi 背后的公司，从买量做 App 到开源卖 API 的转型
+- [3分钟搞懂月之暗面](../../04-ecosystem/17-moonshot-ai/README.md) - Kimi 背后的公司，从买量做 App 到开源卖 API 的转型
 - [3分钟搞懂GLM](../10-glm/README.md) - 同样主打编程和 Agent 的国产开源模型，开放权重时选了另一种安全做法
-- [3分钟搞懂多智能体协作](../../09-agent-engineering/10-multi-agent/README.md) - 多个 Agent 怎么分工配合，Agent 集群是其中一种做法
+- [3分钟搞懂多智能体协作](../../07-agent-engineering/10-multi-agent/README.md) - 多个 Agent 怎么分工配合，Agent 集群是其中一种做法
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - 上下文窗口是什么，为什么越长越难做
 - [3分钟搞懂Transformer](../../01-basics/03-transformer/README.md) - 理解 KDA 之前，先搞懂普通的注意力机制
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开放权重的模型怎么用、许可证有什么区别
-- [3分钟搞懂国产AI编程工具](../../07-dev-tools/05-chinese-ai-coding-tools/README.md) - Kimi Code 和其他国产编程工具怎么搭配使用
+- [3分钟搞懂国产AI编程工具](../../09-dev-tools/05-chinese-ai-coding-tools/README.md) - Kimi Code 和其他国产编程工具怎么搭配使用
 
 **资料来源**：
 

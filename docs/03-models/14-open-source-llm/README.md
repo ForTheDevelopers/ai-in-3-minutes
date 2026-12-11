@@ -169,10 +169,10 @@ print(resp.choices[0].message.content)
 - [3分钟搞懂Qwen](../07-qwen/README.md) - 衍生模型最多的开放模型，同一代就有三种许可证
 - [3分钟搞懂DeepSeek模型](../06-deepseek-models/README.md) - MIT 许可证的国产开放模型，以及蒸馏版 R1 是怎么来的
 - [3分钟搞懂Kimi](../09-kimi/README.md) - 参数规模最大的开放模型之一，以及它的营收门槛条款
-- [3分钟搞懂Hugging Face](../../07-dev-tools/10-hugging-face/README.md) - 下载开源模型最常去的平台
-- [3分钟搞懂Ollama](../../07-dev-tools/11-ollama/README.md) - 一条命令在自己电脑上跑大模型
-- [3分钟搞懂模型量化](../../04-advanced/11-quantization/README.md) - 大模型为什么能塞进普通电脑
-- [3分钟搞懂AI微调和LoRA](../../04-advanced/08-fine-tuning-and-lora/README.md) - 怎么把开源模型调成专属模型
+- [3分钟搞懂Hugging Face](../../09-dev-tools/11-hugging-face/README.md) - 下载开源模型最常去的平台
+- [3分钟搞懂Ollama](../../09-dev-tools/12-ollama/README.md) - 一条命令在自己电脑上跑大模型
+- [3分钟搞懂模型量化](../../06-advanced/11-quantization/README.md) - 大模型为什么能塞进普通电脑
+- [3分钟搞懂AI微调和LoRA](../../06-advanced/08-fine-tuning-and-lora/README.md) - 怎么把开源模型调成专属模型
 
 **资料来源**：
 

@@ -218,8 +218,8 @@ Claude 是更新最快的模型之一，下面这些内容最容易过时：
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - API 按什么计费
 - [3分钟搞懂MCP](../../01-basics/08-mcp/README.md) - Anthropic 提出的工具连接协议
 - [3分钟搞懂Computer Use](../../02-core-capabilities/07-computer-use/README.md) - 让 AI 直接操作电脑
-- [3分钟搞懂Skills](../../09-agent-engineering/04-skills/README.md) - 给 Agent 装上做事方法
-- [3分钟搞懂提示词缓存](../../09-agent-engineering/05-prompt-caching/README.md) - API 省钱最有效的办法
+- [3分钟搞懂Skills](../../07-agent-engineering/04-skills/README.md) - 给 Agent 装上做事方法
+- [3分钟搞懂提示词缓存](../../07-agent-engineering/05-prompt-caching/README.md) - API 省钱最有效的办法
 
 **资料来源**：
 

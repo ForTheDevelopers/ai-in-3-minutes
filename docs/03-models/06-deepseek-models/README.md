@@ -162,8 +162,8 @@ DeepSeek 更新很频繁，下面这些内容最容易变：
 
 **相关阅读**：
 
-- [3分钟搞懂DeepSeek](../../05-ecosystem/15-deepseek/README.md) - 公司篇：深度求索这家公司的来历和打法
-- [3分钟搞懂推理模型](../../04-advanced/01-reasoning-models/README.md) - 「深度思考」到底是怎么回事
+- [3分钟搞懂DeepSeek](../../04-ecosystem/15-deepseek/README.md) - 公司篇：深度求索这家公司的来历和打法
+- [3分钟搞懂推理模型](../../06-advanced/01-reasoning-models/README.md) - 「深度思考」到底是怎么回事
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开放权重模型的整体格局
 - [3分钟搞懂Qwen](../07-qwen/README.md) - 另一个国产开放权重模型，也是蒸馏版 R1 的底子
 - [3分钟搞懂Llama](../05-llama/README.md) - 蒸馏版 R1 的另一个底子

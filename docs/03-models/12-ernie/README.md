@@ -114,8 +114,8 @@
 - [3分钟搞懂Qwen](../07-qwen/README.md) - 开源社区里最常拿来和文心比较的国产模型
 - [3分钟搞懂DeepSeek模型](../06-deepseek-models/README.md) - 同样走 MoE 和低价路线的国产模型
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开源权重、开源协议到底意味着什么
-- [3分钟搞懂多模态AI](../../04-advanced/03-multimodal-ai/README.md) - 文心 5.0 主打的「原生全模态」是什么
-- [3分钟搞懂中国AI公司版图](../../05-ecosystem/10-china-ai-landscape/README.md) - 百度在国内 AI 公司里的位置
+- [3分钟搞懂多模态AI](../../06-advanced/03-multimodal-ai/README.md) - 文心 5.0 主打的「原生全模态」是什么
+- [3分钟搞懂中国AI公司版图](../../04-ecosystem/10-china-ai-landscape/README.md) - 百度在国内 AI 公司里的位置
 
 **资料来源**：
 

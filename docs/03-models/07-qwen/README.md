@@ -137,10 +137,10 @@ print(resp.choices[0].message.content)
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开源模型的整体格局
 - [3分钟搞懂Llama](../05-llama/README.md) - 曾经的开源底座，和 Qwen 对照着看
 - [3分钟搞懂DeepSeek模型](../06-deepseek-models/README.md) - 另一个国产开放权重模型
-- [3分钟搞懂蒸馏](../../04-advanced/10-distillation/README.md) - R1 小模型是怎么从 Qwen 训练出来的
-- [3分钟搞懂推理模型](../../04-advanced/01-reasoning-models/README.md) - 思考模式是怎么回事
+- [3分钟搞懂蒸馏](../../06-advanced/10-distillation/README.md) - R1 小模型是怎么从 Qwen 训练出来的
+- [3分钟搞懂推理模型](../../06-advanced/01-reasoning-models/README.md) - 思考模式是怎么回事
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - API 按什么计费
-- [3分钟搞懂中国AI公司版图](../../05-ecosystem/10-china-ai-landscape/README.md) - 阿里在国内 AI 生态中的位置
+- [3分钟搞懂中国AI公司版图](../../04-ecosystem/10-china-ai-landscape/README.md) - 阿里在国内 AI 生态中的位置
 
 **资料来源**：
 

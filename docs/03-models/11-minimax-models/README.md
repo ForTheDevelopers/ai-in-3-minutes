@@ -198,15 +198,15 @@ MiniMax 基本每两三个月就会更新一代文字模型，语音、视频模
 
 **相关阅读**：
 
-- [3分钟搞懂MiniMax](../../05-ecosystem/18-minimax/README.md) - MiniMax 这家公司的来历、产品和收入
+- [3分钟搞懂MiniMax](../../04-ecosystem/18-minimax/README.md) - MiniMax 这家公司的来历、产品和收入
 - [3分钟搞懂Kimi](../09-kimi/README.md) - 同样面对长上下文的显存问题，Kimi 选的是线性注意力和全注意力混合
 - [3分钟搞懂GLM](../10-glm/README.md) - 另一个主打编程和 Agent 的国产开源模型
 - [3分钟搞懂Transformer](../../01-basics/03-transformer/README.md) - 理解稀疏注意力之前，先搞懂普通的注意力机制
 - [3分钟搞懂Token和上下文](../../01-basics/06-token-and-context/README.md) - 上下文窗口是什么，为什么越长越难做
-- [3分钟搞懂AI算力和GPU](../../04-advanced/07-compute-and-gpu/README.md) - HBM 显存为什么会成为训练和推理的瓶颈
-- [3分钟搞懂AI声音克隆](../../06-applications/06-ai-voice-cloning/README.md) - 声音克隆怎么用，有哪些法律风险
-- [3分钟搞懂AI视频生成](../../06-applications/05-ai-video-generation/README.md) - 视频生成模型的原理和主流产品
-- [3分钟搞懂AI音乐生成](../../06-applications/07-ai-music-generation/README.md) - AI 是怎么写歌的，主流产品怎么选
+- [3分钟搞懂AI算力和GPU](../../06-advanced/07-compute-and-gpu/README.md) - HBM 显存为什么会成为训练和推理的瓶颈
+- [3分钟搞懂AI声音克隆](../../05-applications/06-ai-voice-cloning/README.md) - 声音克隆怎么用，有哪些法律风险
+- [3分钟搞懂AI视频生成](../../05-applications/05-ai-video-generation/README.md) - 视频生成模型的原理和主流产品
+- [3分钟搞懂AI音乐生成](../../05-applications/07-ai-music-generation/README.md) - AI 是怎么写歌的，主流产品怎么选
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开放权重的模型怎么用、许可证有什么区别
 
 **资料来源**：

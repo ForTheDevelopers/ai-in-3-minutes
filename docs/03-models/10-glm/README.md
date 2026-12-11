@@ -167,13 +167,13 @@ GLM 基本两三个月就会更新一代，下面这些内容最容易过时：
 
 **相关阅读**：
 
-- [3分钟搞懂智谱](../../05-ecosystem/16-zhipu/README.md) - GLM 背后的公司，编程套餐怎么把它的收入结构翻了过来
-- [3分钟搞懂国产AI编程工具](../../07-dev-tools/05-chinese-ai-coding-tools/README.md) - 国产模型和编程工具怎么搭配使用
+- [3分钟搞懂智谱](../../04-ecosystem/16-zhipu/README.md) - GLM 背后的公司，编程套餐怎么把它的收入结构翻了过来
+- [3分钟搞懂国产AI编程工具](../../09-dev-tools/05-chinese-ai-coding-tools/README.md) - 国产模型和编程工具怎么搭配使用
 - [3分钟搞懂Kimi](../09-kimi/README.md) - 同样主打编程和 Agent 的国产开源模型，许可证门槛可以和 GLM 对照着看
 - [3分钟搞懂开源大模型](../14-open-source-llm/README.md) - 开放权重的模型怎么用、许可证有什么区别
 - [3分钟搞懂Transformer](../../01-basics/03-transformer/README.md) - 理解 Loop Transformer 之前，先搞懂普通的 Transformer
-- [3分钟搞懂强化学习(RLHF)](../../04-advanced/09-rlhf/README.md) - 后训练里最关键的一步
-- [3分钟搞懂多模态AI](../../04-advanced/03-multimodal-ai/README.md) - 原生多模态和外接视觉模块有什么区别
+- [3分钟搞懂强化学习(RLHF)](../../06-advanced/09-rlhf/README.md) - 后训练里最关键的一步
+- [3分钟搞懂多模态AI](../../06-advanced/03-multimodal-ai/README.md) - 原生多模态和外接视觉模块有什么区别
 
 **资料来源**：
 
