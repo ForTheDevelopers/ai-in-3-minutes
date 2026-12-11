@@ -1,0 +1,15 @@
+/* EPUB 样式：尽量少设，字体交给阅读器，只统一品牌色、引用、表格和图片 */
+body { line-height: 1.75; text-align: justify; }
+h1, h2, h3, h4 { line-height: 1.4; text-align: left; }
+h1 { border-top: 4px solid #FF5A1F; padding-top: 0.6em; margin-top: 2em; }
+h2 { margin-top: 1.5em; }
+a { color: #c2410c; text-decoration: none; }
+blockquote { margin: 1em 0; padding: 0.2em 0 0.2em 0.9em; border-left: 3px solid #FF5A1F; color: #4a4741; }
+figure { margin: 1.2em 0; text-align: center; }
+figure img, p img { max-width: 100%; height: auto; }
+figcaption { font-size: 0.85em; color: #8a857c; margin-top: 0.4em; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85em; margin: 1em 0; }
+th, td { border: 1px solid #d9d4c8; padding: 0.35em 0.5em; text-align: left; vertical-align: top; }
+th { background: #f3f0e8; }
+pre { background: #f6f4ef; padding: 0.7em; border-radius: 4px; white-space: pre-wrap; word-break: break-all; font-size: 0.85em; }
+code { font-family: "JetBrains Mono", monospace; }
