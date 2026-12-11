@@ -9,7 +9,3 @@ Thumbs.db
 
 # mdnice 主题导出，不入库
 *.html
-
-# 电子书构建产物
-tools/ebook/build/
-tools/ebook/dist/
