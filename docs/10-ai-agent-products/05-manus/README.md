@@ -131,4 +131,4 @@ Manus 是这两年变化最多的 AI 公司之一，下面这些信息最容易�
 
 ---
 
-← 上一篇：[3分钟搞懂个人智能体](../04-personal-agent/README.md) ｜ [返回目录](../README.md)
+← 上一篇：[3分钟搞懂个人智能体](../04-personal-agent/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂DeepSeek Harness](../06-deepseek-harness/README.md) →

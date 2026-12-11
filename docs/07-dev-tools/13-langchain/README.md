@@ -360,4 +360,4 @@ LangChain 的核心用法从 1.0 之后已经比较稳定了，下面这些内�
 
 ---
 
-← 上一篇：[3分钟搞懂Dify和扣子](../12-dify-and-coze/README.md) ｜ [返回目录](../README.md)
+← 上一篇：[3分钟搞懂Dify和扣子](../12-dify-and-coze/README.md) ｜ [返回目录](../README.md) ｜ 下一篇：[3分钟搞懂Langfuse](../14-langfuse/README.md) →
