@@ -20,7 +20,10 @@
 
 ![新员工比方：岗前培训把做事方式练成习惯，桌上的产品手册用到时再查](images/05-scene-training-vs-handbook.jpg)
 
-已经有研究专门对比过这两种做法。2024 年发表在 EMNLP 上的论文《Fine-Tuning or Retrieval?》，用同一个 Mistral 7B 模型测试“记住新知识”的效果：在一组模型训练时还没发生的时事问答上，直接用原模型加 RAG 的准确率是 0.875，而用这些资料做微调之后只有 0.504。![《Fine-Tuning or Retrieval?》论文里时事问答的结果表](images/03-ft-vs-rag-current-events-table.jpg)
+已经有研究专门对比过这两种做法。2024 年发表在 EMNLP 上的论文《Fine-Tuning or Retrieval?》，用同一个 Mistral 7B 模型测试“记住新知识”的效果：在一组模型训练时还没发生的时事问答上，直接用原模型加 RAG 的准确率是 0.875，而用这些资料做微调之后只有 0.504。
+
+![《Fine-Tuning or Retrieval?》论文里时事问答的结果表](images/03-ft-vs-rag-current-events-table.jpg)
+
 *图注：论文中的 Table 2，测试的是模型训练时还没发生的时事问答。每一行是一个 7B 模型，Base model 是原模型直接回答，+ RAG 是先检索资料再回答，FT-reg 是用原始资料微调，FT-par 是用同一批资料改写出多个版本再微调。以第一行 Mistral 7B 为例：原模型是 0.481，加上 RAG 提高到 0.875，而微调后只有 0.504，几乎没有提升；把资料改写成多个版本再微调能提高到 0.588，但离 RAG 还差很远。*
 
 原因也不难理解：微调是把信息揉进几十亿个参数里，模型学到的是“大概的印象”，很难做到准确回忆某个具体数字；而且资料一更新，就得重新训练一次。
