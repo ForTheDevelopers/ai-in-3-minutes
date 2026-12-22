@@ -1,6 +1,6 @@
 # 3分钟搞懂腾讯AI
 
-> ⭐入门 · 更新于 2026-12-02
+> ⭐入门 · 更新于 2026-12-05
 >
 > 腾讯在 AI 助手元宝上撒了 10 亿红包，最后承认不及预期、大幅缩减投入；真正跑出来的是办公智能体 WorkBuddy 和微信里的小微。本文按腾讯这三年的几次选择，讲清它的 AI 现在靠什么、钱花在哪、和字节阿里有什么不同。
 
@@ -77,7 +77,7 @@
 
 模型这一侧，腾讯 2025 年底做了一次大的人事调整。前 OpenAI 研究员**姚顺雨**在 2025 年 12 月出任腾讯首席 AI 科学家，同时负责大语言模型和 AI Infra（训练和部署模型用的底层系统）。2026 年 3 月腾讯撤销了 AI Lab，部分人员并入混元；7 月 23 日，混元的大语言模型部和多模态模型部合并成**基础模型部**，统一由姚顺雨管理。
 
-之后混元的更新速度明显加快：4 月发布 Hy3 preview，7 月发布 Hy3 正式版，8 月底开源 Hy4 preview，11 月 4 日发布 Hy4 正式版。11 月 20 日，Hy4 和轻量版 Hy4 flash 一起开放了权重，用的是 Apache 2.0 这种允许免费商用和修改的协议，至此混元的语言模型已经全部开源。
+之后混元的更新速度明显加快：4 月发布 Hy3 preview，7 月发布 Hy3 正式版，8 月底开源 Hy4 preview，11 月 4 日发布 Hy4 正式版。11 月 20 日，Hy4 和轻量版 Hy4 flash 一起开放了权重，至此混元的语言模型已经全部开源。它们用的是腾讯自己的 Tencent Hy License，这份协议是从 Apache 2.0 改出来的，个人和大多数公司可以免费商用和修改，但如果是用它对外提供模型服务、年收入超过 5000 万美元，或者产品月活超过 1 亿，就需要单独找腾讯授权。
 
 | 模型 | 总参数 / 每次激活 | 特点 |
 |------|------|------|
@@ -144,7 +144,7 @@
 - [3分钟搞懂字节跳动AI](../11-bytedance-ai/README.md) - 另一家大厂：豆包加火山引擎的打法
 - [3分钟搞懂中国AI公司版图](../10-china-ai-landscape/README.md) - 腾讯在国产 AI 公司里的位置
 - [3分钟搞懂AI办公助手](../../05-applications/02-ai-office-assistant/README.md) - WorkBuddy 所在的办公 AI 赛道
-- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - Apache 2.0 这类开源协议意味着什么
+- [3分钟搞懂开源大模型](../../03-models/14-open-source-llm/README.md) - 开放权重和各种开源协议的区别
 
 **资料来源**：
 
@@ -162,6 +162,7 @@
 - 凤凰网科技，腾讯云宣布元宝搜索对外开放（2026-10）：https://tech.ifeng.com/c/8xOrRFA0TId
 - 澎湃新闻，腾讯混元合并成立基础模型部，姚顺雨统一管理（2026-07）：https://m.thepaper.cn/detail/33657686
 - IT之家，腾讯 Hy4 正式开源（2026-11-20）：https://www.ithome.com/1/029/841.htm
+- Hugging Face，tencent/Hy4 模型卡与 LICENSE（Tencent Hy License 1.0）：https://huggingface.co/tencent/Hy4
 - 腾讯元器停服公告：https://yuanqi.tencent.com/cl/service-discontinuation
 - 图 1：量子位整理的腾讯 AI 三个应用入口，出自《腾讯 AI 赛马：WorkBuddy 已立》：https://www.qbitai.com/2026/11/513721.html
 - 图 2：QuestMobile《2026 年 9 月 AI 原生 App 月活榜单》，转引自快科技：https://news.mydrivers.com/1/1158/1158862.htm

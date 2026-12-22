@@ -1,6 +1,6 @@
 # 3分钟搞懂AI Agent
 
-> ⭐⭐中级 · 更新于 2026-10-20
+> ⭐⭐中级 · 更新于 2026-11-16
 >
 > AI Agent 是能自己拆任务、调用工具、看结果再调整的 AI。本文讲清它和普通聊天、固定工作流的区别，它由哪几部分组成，2026 年能可靠完成多长的任务，以及国内外有哪些可以直接上手的 Agent 产品和开发框架。
 
@@ -139,13 +139,13 @@ Agent 的能力提升得很快。评测机构 METR 专门测过 AI 能独立完�
 | 平台 | 产品 | 能做什么 | 访问 |
 | ---- | ---- | -------- | ---- |
 | 阿里 | 千问 App | 接入淘宝、支付宝、飞猪、高德，一句话点外卖、订酒店、买东西 | qianwen.com |
-| 字节 | 扣子 | 搭建自己的智能体和工作流，2026 年的 3.0 版本强化了多 Agent 协作 | 主站 coze.cn；开发者入口「扣子编程」code.coze.cn |
+| 字节 | 扣子 | 3.0 版本起主站变成直接能用的 AI 助手，支持多人和多个 Agent 一起协作；想自己做智能体，可以在扣子编程里用一句话描述需求，让 AI 生成 | 主站 coze.cn；开发者入口「扣子编程」code.coze.cn |
 | 字节 | 豆包手机助手 | 和手机厂商合作，在系统层面帮你跨 App 操作手机 | 合作机型 |
 | 百度 | 文心智能体平台 | 零代码创建智能体，可以分发到百度搜索等入口 | agents.baidu.com |
 | 腾讯 | 腾讯云智能体开发平台（ADP） | 面向企业搭建智能客服、知识助手等智能体，支持低代码编排工作流 | 腾讯云官网 cloud.tencent.com |
 | 智谱 | AutoGLM | 开源的手机操作 Agent，用自然语言控制手机 | 开源项目 |
 
-如果你只是想体验 Agent 能做什么，比较适合小白用户的是直接用千问 App 办事，或者用扣子搭一个自己的小助手；AutoGLM 需要自己部署，更适合极客用户；如果你是开发者，可以看文章后面的开发框架。
+如果你只是想体验 Agent 能做什么，比较适合小白用户的是直接用千问 App 办事，或者直接用扣子让 Agent 帮你查资料、写文档；AutoGLM 需要自己部署，更适合极客用户；如果你是开发者，可以看文章后面的开发框架。
 
 ## 时效性提醒
 
@@ -189,7 +189,7 @@ Agent 能调用的工具，常见的有这几类：
 | Claude Agent SDK | Anthropic | 就是 Claude Code 背后的那套骨架，自带文件操作、子 Agent | 想做编程类、操作类 Agent 的开发者 | code.claude.com/docs/en/agent-sdk/overview |
 | Google ADK | Google | 支持多种编程语言，对 Gemini 优化 | 用 Google Cloud 的团队 | adk.dev |
 | Microsoft Agent Framework | 微软 | AutoGen 和 Semantic Kernel 的后继者 | 用 Azure 和 .NET 的企业 | github.com/microsoft/agent-framework |
-| 扣子 | 字节跳动 | 低代码，拖拽就能搭智能体和工作流 | 不写代码的普通用户 | 主站 coze.cn；开发者入口「扣子编程」code.coze.cn |
+| 扣子编程 | 字节跳动 | 用一句话描述需求，由 AI 写代码生成智能体和工作流；原来的拖拽式开发已经不再对新用户开放 | 不写代码的普通用户 | code.coze.cn |
 
 另外要注意，2023 年爆火的 AutoGPT 现在已经转型成了可视化的 Agent 搭建平台，原来那个全自动执行的版本基本只做维护，不太适合再作为入门选择。
 
@@ -223,6 +223,8 @@ Agent 能调用的工具，常见的有这几类：
 - 腾讯云，智能体开发平台产品概述：https://cloud.tencent.com/document/product/1759/104193
 - 腾讯新闻，豆包手机助手：https://news.qq.com/rain/a/20260918A09OKV00
 - 新京报，智谱开源 AutoGLM：https://m.bjnews.com.cn/detail/1765245862129382.html
+- 扣子官方文档，关于低代码项目（低代码开发平台不再向新注册用户开放）：https://docs.coze.cn/about-low-code-project
+- 扣子官方文档，扣子编程概述：https://docs.coze.cn/guides_welcome
 
 ---
 
