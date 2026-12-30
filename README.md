@@ -21,6 +21,12 @@
 
 目前收录 10 章、110 篇文章，另外有前言、阅读指南、术语表和后记，可以当成一本书从头读到尾。第一次来，建议先看[前言](./docs/00-start/01-preface.md)和[阅读指南](./docs/00-start/02-reading-guide.md)。
 
+## 下载电子书
+
+全书有 PDF 和 EPUB 两种格式，可以离线阅读：[**下载最新版电子书**](https://github.com/ForTheDevelopers/ai-in-3-minutes/releases/latest)
+
+PDF 适合电脑和平板，EPUB 适合手机和电子书阅读器。电子书不含动图和各篇的资料来源，需要的话请看仓库里的文章或[线上版](https://devclub.cc/series/3min-ai)。
+
 ## 每篇文章怎么读
 
 每篇只讲一个概念、一个模型、一家公司或者一款产品。小节按内容来安排，不套固定模板，但都会有这几样：
