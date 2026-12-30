@@ -1,6 +1,6 @@
 # 3分钟搞懂WorkBuddy
 
-> ⭐入门 · 更新于 2026-11-16
+> ⭐入门 · 更新于 2026-12-28
 >
 > WorkBuddy 是腾讯 3 月推出的桌面办公智能体，一句话派活，它自己读文件、拆步骤、交付文档和表格。半年多里它加了手机派活、企业版、开放平台和 AI 专属卡，正变成腾讯办公产品的总入口。本文讲清它能做什么、和同类的区别、用时注意什么。
 
@@ -22,7 +22,7 @@
 交付: 文件夹里多出一份 Excel 汇总表和一份 PPT
 ```
 
-它是腾讯云 **CodeBuddy**（腾讯的 AI 编程工具）团队做的，3 月 9 日正式上线，支持 Windows 和 macOS。可以把它理解成把 AI 编程工具那套「自己规划、自己执行」的本事，搬到了写文档、做表格、整理文件这些普通办公任务上。
+它是腾讯云 **CodeBuddy**（腾讯的 AI 编程工具，12 月 15 日已更名为 **WorkBuddy Code**）团队做的，3 月 9 日正式上线，支持 Windows 和 macOS。可以把它理解成把 AI 编程工具那套「自己规划、自己执行」的本事，搬到了写文档、做表格、整理文件这些普通办公任务上。
 
 ![WorkBuddy 桌面端首页：左侧是新建任务、助理、项目、专家·技能·连接器等入口，中间是输入框，下方可以选择工作空间和权限](images/01-workbuddy-desktop-home.jpg)
 *图注：WorkBuddy 官网放出的桌面端界面。输入框下方的「选择工作空间」就是授权它读写的文件夹，「默认权限」对应后文讲的权限模式。顶部的「日常办公 / 代码开发 / 创意设计」三个模式，在 11 月的新版本里已经合并成统一的入口。*
@@ -44,7 +44,9 @@ WorkBuddy 的起点很仓促。负责人汪晟杰接受采访时说，项目是 
 
 这一步决定了 WorkBuddy 后来的方向：先把个人用户吸引进来，再往企业卖。内部试用阶段，腾讯人力、行政、运营、销售等岗位有超过 1.2 万名员工在用它。
 
-模型方面，国内版可以在混元、DeepSeek、GLM、Kimi、MiniMax 等模型之间切换，后来也支持接入自定义模型。腾讯自家的混元每出新模型，基本都会先在 WorkBuddy 上线，11 月 4 日发布的 Hy4 也是当天接入。腾讯在二季度披露，换上 Hy3 之后，WorkBuddy 的任务解决率从 72% 提升到了 90%，自己选模型的用户里有 60% 选了 Hy3。
+后来胜出的是 WorkBuddy。QClaw 在 9 月 24 日宣布停运，并引导用户迁移到 WorkBuddy，12 月 24 日已经正式停止运营。如果你以前用过 QClaw，可以在 2027 年 3 月 24 日之前登录客户端下载备份，之后数据会被删除。
+
+模型方面，国内版可以在混元、DeepSeek、GLM、Kimi、MiniMax 等模型之间切换，后来也支持接入自定义模型。腾讯自家的混元每出新模型，基本都会先在 WorkBuddy 上线，11 月 4 日发布的 Hy4 也是当天接入，12 月 24 日发布的 Hy4.1 flash 同样由它首发，限时免费到 2027 年 1 月 31 日。腾讯在二季度披露，换上 Hy3 之后，WorkBuddy 的任务解决率从 72% 提升到了 90%，自己选模型的用户里有 60% 选了 Hy3。
 
 ## 人不在电脑前，怎么派活？
 
@@ -141,13 +143,15 @@ WorkBuddy 的起点很仓促。负责人汪晟杰接受采访时说，项目是 
 
 海外最接近的产品是 Anthropic 的 **Claude Cowork**，1 月先在 macOS 上推出，2 月支持 Windows，4 月结束测试，所有 Claude 付费订阅用户都能用，免费用户不能用。它和 WorkBuddy 都是「在你授权的文件夹里自己干活」的思路，不过 Claude Cowork 只能用 Claude 模型，在国内也无法直接使用。
 
-热度方面，易观的统计显示，WorkBuddy 6 月的 PC 端访问量是 2097 万次，在国内同类产品里排第一，比第二、三名加起来还多。腾讯一季度财报也称，按日活跃账户数计算，WorkBuddy 是国内最受欢迎的效率类 AI 智能体。
+热度方面，易观的统计显示，WorkBuddy 6 月的 PC 端访问量是 2097 万次，在国内同类产品里排第一，比第二、三名加起来还多。腾讯一季度财报也称，按日活跃账户数计算，WorkBuddy 是国内最受欢迎的效率类 AI 智能体。到 11 月初，腾讯公布的 WorkBuddy 日活已经超过 1000 万。
+
+不过竞争也在变激烈。按 QuestMobile 的多端合计口径，2026 年 10 月千问办公的月活是 4670.9 万，超过了 WorkBuddy 的 3666.5 万，豆包工作是 1926.3 万。这几组数据的统计方式不一样，不能直接放在一起比较。
 
 ## 怎么收费？
 
-WorkBuddy 按**积分**收费，积分和腾讯的 CodeBuddy 共用，Buddy One 推出后也能在腾讯文档、ima、腾讯网盘里用。一个任务扣多少积分，取决于用的是哪个模型、消耗了多少 Token（模型处理文字的计量单位）和任务有多复杂，所以同样一句话，换个模型扣的积分可能差很多。
+WorkBuddy 按**积分**收费，积分和 WorkBuddy Code（原来的 CodeBuddy）共用，Buddy One 推出后也能在腾讯文档、ima、腾讯网盘里用。一个任务扣多少积分，取决于用的是哪个模型、消耗了多少 Token（模型处理文字的计量单位）和任务有多复杂，所以同样一句话，换个模型扣的积分可能差很多。
 
-国内个人版有一个免费的体验档，付费档从 7 月 1 日起分成三档，按月购买分别是标准版每月 99 元、高级版 199 元、旗舰版 999 元，对应每月 2000、4000、20000 基础积分，连续包月和包年更便宜，活动期间还会加赠积分。海外版的 Pro 档是每月 10 美元（约合人民币 70 元）。企业版价格见上文。
+国内个人版有一个免费的体验档，每月 500 积分，付费档从 7 月 1 日起分成三档，按月购买分别是标准版每月 99 元、高级版 199 元、旗舰版 999 元，对应每月 2000、4000、20000 基础积分，连续包月更便宜，分别是 70 元、140 元和 700 元，包年还能再低一些，活动期间还会加赠积分。如果你是 7 月 1 日之前的老会员，并且一直开着月付自动续费，要注意每月 58 元的老价格只到 2026 年 12 月 31 日，2027 年 1 月 1 日起会按 70 元续费。海外版的 Pro 档是每月 10 美元（约合人民币 70 元）。企业版价格见上文。
 
 需要注意的是，腾讯新模型刚上线时经常有限时免费，但也容易排队。Hy4 上线第一天就有大量用户碰到额度限制，腾讯随后对 WorkBuddy 做了十倍扩容。如果你遇到排队，可以先换一个模型。
 
@@ -165,7 +169,7 @@ WorkBuddy 按**积分**收费，积分和腾讯的 CodeBuddy 共用，Buddy One 
 
 ## 时效性提醒
 
-WorkBuddy 平均两三天就更新一个版本，下面这些信息最容易变：
+WorkBuddy 更新很快，12 月到现在就已经发了 6 个版本，下面这些信息最容易变：
 
 - 套餐价格、积分规则和限时活动；
 - 支持的模型列表，尤其是混元新模型的免费期；
@@ -190,9 +194,15 @@ WorkBuddy 平均两三天就更新一个版本，下面这些信息最容易变�
 
 - WorkBuddy 官网首页（文中桌面端界面图出处）：https://www.workbuddy.cn/
 - WorkBuddy 官方文档，产品介绍（腾讯内部 1 月 19 日开始试用、超过 1.2 万名员工使用）：https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Product-Guide
-- WorkBuddy 官方文档，更新日志（9 月至 11 月版本、首页改版、定时任务、锁屏运行）：https://www.workbuddy.cn/docs/workbuddy/Changelog
+- WorkBuddy 官方文档，更新日志（9 月至 12 月版本、首页改版、定时任务、锁屏运行）：https://www.workbuddy.cn/docs/workbuddy/Changelog
 - WorkBuddy 官方文档，权限模式（默认权限与完全访问）：https://www.workbuddy.ai/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Permission-Modes
 - 腾讯云文档，WorkBuddy 企业版计费（企业旗舰版、专享版价格与积分）：https://cloud.tencent.com/document/product/1831/134333
+- WorkBuddy 官方文档，定价（个人版各档价格、积分、老会员续费规则）：https://www.workbuddy.cn/docs/workbuddy/Pricing
+- 新浪科技，CodeBuddy 更名为 WorkBuddy Code 并发布 5.0（2026-12-15）：https://finance.sina.com.cn/tech/digi/2026-12-15/doc-inkeezzm4398969.shtml
+- 凤凰网科技，QClaw 宣布 12 月 24 日停运（2026-09-24）：https://tech.ifeng.com/c/8wfqN5RCBg3
+- 腾讯新闻，Hy4.1 flash 正式发布，WorkBuddy 首发接入（2026-12-24）：https://news.qq.com/rain/a/20261224A0IG3Y00
+- 界面新闻，QuestMobile 2026 年 10 月办公 AI 月活：https://www.jiemian.com/article/15394589.html
+- 凤凰网科技，腾讯三季度业绩（WorkBuddy 日活超过 1000 万）：https://tech.ifeng.com/c/8yA7yDHh2pg
 - ToolNavs，WorkBuddy 套餐和积分怎么选（按 2026-09-13 官方购买页整理的国内个人版价格）：https://toolnavs.com/zh/article/1989-workbuddy-mian-fei-ma-tao-can-he-ji-fen-zhe-yang-xuan-geng-sheng-qian
 - WorkBuddy 海外版文档，订阅说明（Pro 每月 10 美元）：https://www.workbuddy.ai/docs/workbuddy/Subscription
 - 界面新闻，腾讯 WorkBuddy 上线（3 月 9 日上线、CodeBuddy 团队、兼容 OpenClaw 技能、可切换模型）：https://www.jiemian.com/article/14087972.html

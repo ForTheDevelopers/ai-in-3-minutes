@@ -1,6 +1,6 @@
 # 3分钟搞懂混元
 
-> ⭐⭐中级 · 更新于 2026-12-05
+> ⭐⭐中级 · 更新于 2026-12-28
 >
 > 混元是腾讯的模型家族，语言、图像、3D、视频、翻译都有。本文讲清 Hy 和 Hunyuan 两套名字怎么对应、Hy4 的开源协议其实不是 Apache 2.0，以及 3D、图像的开源版和最新版为什么不是同一个。
 
@@ -22,16 +22,16 @@
 
 | 方向 | 最新版本 | 能下载的开源版本 |
 |------|------|------|
-| 语言模型 | Hy4、Hy4 flash（2026-11） | Hy4、Hy4 flash、Hy3 都已开源 |
-| 图像生成 | Hy Image 3.5 preview（2026-09） | HunyuanImage 3.0 |
+| 语言模型 | Hy4（2026-11）、Hy4.1 flash（2026-12） | Hy4、Hy4.1 flash、Hy4 flash、Hy3 都已开源 |
+| 图像生成 | Hy Image 3.5（2026-12） | HunyuanImage 3.0 |
 | 3D 物体生成 | Hy3D 3.6（2026-11） | Hunyuan3D 2.1 |
-| 3D 场景生成 | 混元世界模型 2.0（2026-04） | 2.0 已开源 |
+| 3D 场景生成 | 混元世界模型 2.1（腾讯云上可以调用） | 混元世界模型 2.0（2026-04） |
 | 视频生成 | HunyuanVideo 1.5（2025-11） | 1.5 已开源 |
 | 翻译 | Hy-MT3（2026-11） | 已开源 |
 
 从这张表可以看出，**语言模型是最新版也开源，而 3D 和图像是「旧版开源、新版收费」**。腾讯的思路大概是：语言模型的竞争对手太多，开源能换来更多开发者和海外用户；而 3D 和图像是混元最有优势的方向，最新的版本留在腾讯云上收费。这是我们根据发布情况做的判断，腾讯没有这样说过。
 
-## 语言模型：一年里连发四个版本
+## 语言模型：一年里连发六个版本
 
 混元的语言模型在 2025 年之前并不算突出。转折发生在 2025 年底：前 OpenAI 研究员姚顺雨出任腾讯首席 AI 科学家，2026 年 7 月混元的大语言模型部和多模态模型部又合并成了基础模型部，由他统一管理。之后混元的更新速度明显加快：
 
@@ -42,6 +42,7 @@
 | Hy4 preview | 2026-08 | 7700 亿 / 490 亿 | 100 万 | 只能处理文字，主打 Agent 和编程 |
 | Hy4 正式版 | 2026-11 | 7700 亿 / 490 亿 | 100 万 | 新增看图和操作电脑 |
 | Hy4 flash | 2026-11 | 2200 亿 / 120 亿 | 100 万 | 轻量版，支持看图，便宜很多 |
+| Hy4.1 flash | 2026-12 | 2200 亿 / 120 亿 | 100 万 | Hy4 flash 的升级版，价格不变 |
 
 表里的「总参数 / 每次激活」说的是 **MoE（混合专家）架构**：模型里有很多组「专家」，每处理一个词只调用其中一小部分。所以 Hy4 虽然有 7700 亿参数，每次实际参与计算的只有 490 亿，回答速度和成本都比同样大小的普通模型低很多。
 
@@ -49,10 +50,12 @@ Hy4 正式版最大的变化是**能看图、能操作电脑**了。preview 版�
 
 Hy4 flash 是给高频、日常任务准备的。它的总参数是 2200 亿，每次只激活 120 亿，腾讯称它的成本比 Hy4 低 95%，在用户满意度测试里和 Claude Haiku 5.5 接近。在 WorkBuddy 里，复杂的长任务交给 Hy4，大量的日常任务交给 Hy4 flash。
 
+12 月 24 日，腾讯又发布并开源了 **Hy4.1 flash** 来接替 Hy4 flash。它的参数规模和价格都没有变，主要提升的是做 PPT、处理文档和表格、写前端页面和操作电脑的能力：在测试操作电脑能力的 OSWorld 2.1 上，它的任务成功率是 74.9%，比 Hy4 flash 高 6.8 个百分点。这个成绩同样是腾讯自己公布的。
+
 ![Hy4 flash 与 DeepSeek、Claude Haiku 5.5、GLM 的盲测对比：满意度、完成时间、单任务成本](images/01-hy4-flash-blind-evaluation.jpg)
 *图注：腾讯公布的 Hy4 flash 盲测结果，从左到右依次是满意度（满分 4 分）、完成一个任务的中位耗时和单个任务的成本。Hy4 flash 的满意度是 2.79 分，和 Claude Haiku 5.5 的 2.81 分接近，但单任务成本只要 0.26 元，Haiku 5.5 要 4.73 元；满意度最高的是 DeepSeek-V4.1-Flash，不过它更慢、成本也更高。对比模型都用的是高档位。来源：Hugging Face tencent/Hy4-flash 模型卡。*
 
-那 Hy4 到底有多强呢？在第三方的 Arena Agent 榜上，Hy4 排在全部厂商的第 5 名，是排名最高的国产模型，但前四名都是 Claude、Gemini、GPT 这些海外大厂的闭源模型，而且它和第 6 名的 Kimi 只差 0.1 个百分点。腾讯自己在发布时也写明了，Hy4 和顶尖闭源模型之间「仍然存在较大差距」。**所以比较客观的定位是：开源模型里的第一梯队，但还不是全球最强的那一档。**
+那 Hy4 到底有多强呢？11 月发布时，Hy4 在第三方的 Arena Agent 榜上排在全部厂商的第 5 名，是当时排名最高的国产模型，但前四名都是 Claude、Gemini、GPT 这些海外大厂的闭源模型，而且它和第 6 名的 Kimi 只差 0.1 个百分点。腾讯自己在发布时也写明了，Hy4 和顶尖闭源模型之间「仍然存在较大差距」。**所以比较客观的定位是：开源模型里的第一梯队，但还不是全球最强的那一档。**
 
 ![Hy4 在 12 项评测上和 GLM 5.3、DeepSeek-V4.1-Flash、Kimi K3.1 Pro、Claude Opus 5.5、GPT 6.1 Sol 的对比柱状图](images/02-hy4-benchmark-highlights.jpg)
 *图注：腾讯在 Hy4 模型卡里公布的 12 项评测，蓝色柱子是 Hy4，柱子里的蓝色虚线是 Hy4 preview 的成绩。可以看到，Hy4 在这 12 项上都高于 GLM 5.3 和 DeepSeek-V4.1-Flash，和 Kimi K3.1 Pro 互有胜负、各赢 6 项，有 4 项超过 GPT 6.1 Sol，但每一项都低于 Claude Opus 5.5。标了 internal 的是腾讯自建的评测，带 * 的是这次发布时才第一次测的项目。来源：Hugging Face tencent/Hy4 模型卡。*
@@ -67,7 +70,7 @@ Hy3 用的则是另一份协议：**Tencent Hy Community License**。这份协�
 
 所以简单总结一下：
 
-- **Hy4、Hy4 flash**：Tencent Hy License，去掉了地区限制，只对超大规模商用设了门槛，是混元目前最宽松的协议
+- **Hy4、Hy4 flash、Hy4.1 flash**：Tencent Hy License，去掉了地区限制，只对超大规模商用设了门槛，是混元目前最宽松的协议
 - **Hy3 和 2025 年的老模型**：社区许可证，欧盟、英国、韩国不能用。如果你的产品面向海外，尤其是欧洲用户，**选 Hy4 而不是 Hy3**
 
 ![动画：红笔在 Hy4 和 Hy3 的 LICENSE 原文上依次圈出「不是 Apache 2.0」、两条商用门槛、内部使用豁免和三个地区限制](images/01-license-annotate.gif)
@@ -88,7 +91,7 @@ Hy3 用的则是另一份协议：**Tencent Hy Community License**。这份协�
 
 如果你想自己在本地跑，能用的是 Hunyuan3D 2.1 和混元世界模型 2.0；如果追求最好的效果，就要用腾讯云上的 Hy3D 3.6。
 
-图像这边也是同样的情况。2025 年 9 月开源的 HunyuanImage 3.0 是一个 800 亿参数的 MoE 模型，2026 年 1 月又开源了能改图的图生图版本，在 LMArena 的图像榜单上进入过全球第一梯队。2026 年 9 月发布的 Hy Image 3.5 preview 则主要通过腾讯云 API 和元宝、ima 等腾讯产品提供，最高输出 2K 分辨率，一张 2K 图大约 0.15 元。腾讯称它和字节的 Seedream 5.0 Pro 水平相当，不过这个结论来自腾讯自己组织的设计师盲测。
+图像这边也是同样的情况。2025 年 9 月开源的 HunyuanImage 3.0 是一个 800 亿参数的 MoE 模型，2026 年 1 月又开源了能改图的图生图版本，在 LMArena 的图像榜单上进入过全球第一梯队。最新的 Hy Image 3.5 在 2026 年 9 月先推出了 preview 版，12 月 17 日发布了正式版，主要通过腾讯云 API 和元宝、WorkBuddy 等腾讯产品提供，最高输出 2K 分辨率，一张 2K 图 0.2 元。正式版还能输出透明背景的图片，以及一次生成风格统一的一组图。腾讯称它和字节的 Seedream 5.5 整体持平，和 GPT-Image-2.6 还有差距，不过这个结论来自腾讯自己组织的盲测。
 
 另外两个方向也值得知道：
 
@@ -112,14 +115,14 @@ Hy4 是开源的，下载权重不收授权费，但这不代表用起来就是�
 | 模型 | 输入 | 输出 | 缓存命中 |
 |------|------|------|------|
 | Hy4 | 6 元 | 18 元 | 0.3 元 |
-| Hy4 flash | 0.5 元 | 2 元 | 0.02 元 |
+| Hy4.1 flash | 0.5 元 | 2 元 | 0.02 元 |
 
-一个好消息是：**Hy4 到 2026 年 12 月 31 日之前按五折计费**。另外 Hy4 flash 的价格只有 Hy4 的十分之一左右，日常的问答、摘要、分类这类任务，先试 Hy4 flash 一般就够了。Hy4 也已经上线了 OpenRouter，海外开发者可以直接调用。
+需要注意的是，**Hy4 的五折优惠到 2026 年 12 月 31 日截止**，之后就恢复成上面的目录价。另外 Hy4.1 flash 的价格只有 Hy4 的十分之一左右，日常的问答、摘要、分类这类任务，先试 Hy4.1 flash 一般就够了。腾讯云上的 Hy4 flash 已经直接升级成了 Hy4.1 flash，调用时的模型名还是 `hy4-flash`，之前接入过的用户不用改代码。Hy4 也已经上线了 OpenRouter，海外开发者可以直接调用。
 
 按需求来选的话，可以参考下面的思路：
 
-- **个人或小团队**：直接用腾讯云 API，简单任务用 Hy4 flash，复杂的 Agent、编程任务再换 Hy4
-- **有内网部署需求的企业**：考虑下载 Hy4 或 Hy4 flash 的开源权重自己部署，优先用官方提供的 FP8 版本，vLLM 和 SGLang 这两个常用的推理框架都已经支持
+- **个人或小团队**：直接用腾讯云 API，简单任务用 Hy4.1 flash，复杂的 Agent、编程任务再换 Hy4
+- **有内网部署需求的企业**：考虑下载 Hy4 或 Hy4.1 flash 的开源权重自己部署，优先用官方提供的压缩版本（Hy4 有 FP8 版，Hy4.1 flash 有 INT4 版），vLLM 和 SGLang 这两个常用的推理框架都已经支持
 - **产品面向欧洲等海外市场**：选 Hy4 系列，不要选带地区限制的 Hy3
 - **做 3D、图像、视频的开发者**：开源的 Hunyuan3D 2.1、HunyuanVideo 1.5 对硬件要求低得多，适合拿来自己跑；追求最新效果再用腾讯云上的 Hy3D 3.6 和 Hy Image 3.5
 - **需要离线翻译**：Hy-MT3 的小尺寸版本可以直接放在本地设备上
@@ -130,7 +133,7 @@ Hy4 是开源的，下载权重不收授权费，但这不代表用起来就是�
 
 - **模型版本**：腾讯在三季度业绩会上提到，高端 GPU 供应受限，下一代混元的发布时间短期内可能会推迟
 - **开源协议**：Hy4 和 Hy3 的协议条款不一样，以 Hugging Face 上各个模型的 LICENSE 文件为准
-- **价格**：Hy4 的五折优惠到 2026 年 12 月 31 日截止，Hy3D 3.6 按次计费的价格也还可能调整，API 价格以腾讯云 TokenHub 控制台为准
+- **价格**：Hy4 的五折优惠到 2026 年 12 月 31 日截止，之后恢复目录价；Hy3D 3.6 按次计费的价格也还可能调整，API 价格以腾讯云 TokenHub 控制台为准
 - **旧版本**：Hy4 preview 已经被正式版替代，新项目直接用 Hy4
 
 相关官网：
@@ -152,6 +155,10 @@ Hy4 是开源的，下载权重不收授权费，但这不代表用起来就是�
 - Hugging Face，tencent/Hy4 模型卡与 LICENSE（Tencent Hy License 1.0）：https://huggingface.co/tencent/Hy4
 - Hugging Face，tencent/Hy4-flash 模型卡：https://huggingface.co/tencent/Hy4-flash
 - Hugging Face，tencent/Hy3-preview 模型卡与 LICENSE（Tencent Hy Community License）：https://huggingface.co/tencent/Hy3-preview
+- Hugging Face，tencent/Hy4.1-flash 模型卡（2026-12-24，参数、OSWorld 成绩、定价说明）：https://huggingface.co/tencent/Hy4.1-flash
+- 腾讯云文档，TokenHub 模型价格（2026-12-24 更新，含 Hy4 五折截止时间）：https://cloud.tencent.com/document/product/1823/130055
+- 腾讯云，Hy4.1 flash 模型详情（Hy4 flash 升级说明）：https://cloud.tencent.com/tokenhub/hy4-flash
+- InfoQ，腾讯混元 Hy Image3.5 正式发布（2026-12-17）：https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840
 - 腾讯，腾讯混元 Hy4 flash 正式发布：https://www.tencent.com/zh-cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/
 - IT之家，腾讯 Hy4 正式开源，混元 LLM 系列实现全量开放（2026-11-20）：https://www.ithome.com/1/029/841.htm
 - 凤凰网科技，耗时 4 小时、调用工具 1492 次：首次能操作电脑的腾讯混元 Hy4 交出了什么：https://tech.ifeng.com/c/8xmLKMxkglG
