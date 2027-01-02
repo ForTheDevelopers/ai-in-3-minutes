@@ -76,7 +76,7 @@ Claude 的版本号比较多，下面只列出真正改变了什么的几次：
 
 对普通用户和大部分开发者来说，能用到的就是 Fable。
 
-![Fable 和 Mythos 是同一个模型：Fable 带安全分类器、所有人可用，Mythos 要审核后才能用、主要面向安全防御机构](images/03-comparison-fable-vs-mythos.jpg)
+![Fable 和 Mythos 是同一个模型：Fable 带安全分类器、所有人可用，Mythos 要审核后才能用，面向安全防御和生命科学](images/03-comparison-fable-vs-mythos-v2.jpg)
 
 ## claude.ai 里能用到哪个模型？
 
@@ -109,7 +109,7 @@ Max 和 Ultra 这两档是 2026 年 10 月底改的名字：原来 100 美元的
 - **Claude Design**：2026 年 4 月推出的设计工具，可以用对话的方式做出网页原型、幻灯片等设计稿。12 月它已经并入 Claude 主界面，所有套餐都能用，原来的独立网站在 12 月 14 日关闭了。
 - **Claude Duet**：会主动干活的 Agent，它会查看你连接的邮箱、日历等工具，不用等你开口就能把任务接过去做。2026 年 12 月 10 日结束预览，Pro、Max、Ultra 和 Team 套餐可以用，不过能不能用还要看你所在的国家和地区。
 
-![Claude 的五个主要产品：聊天、Claude Code、Cowork、Claude in Chrome 和 Claude Design](images/04-framework-claude-product-family.jpg)
+![Claude 的六个主要产品：聊天、Claude Code、Cowork、Claude in Chrome、Claude Design 和 Claude Duet](images/04-framework-claude-product-family-v2.jpg)
 
 另外，Anthropic 提出的 **MCP**（连接外部工具的协议）和 **Skills**（把做事方法打包给 AI 用的技能包）都已经成了行业里通用的做法，也都捐给了 Linux 基金会旗下的 Agentic AI Foundation 来维护，不只是 Claude 在用。
 
